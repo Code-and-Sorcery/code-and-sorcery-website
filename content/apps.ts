@@ -77,7 +77,7 @@ export const apps: AppEntry[] = [
   {
     slug: "lance",
     path: "/apps/lance",
-    name: "lancé.",
+    name: "Lancé.",
     status: "building",
     surface: "iOS · Android",
     tech: ["React Native", "Bullet", "Filament"],
