@@ -23,7 +23,7 @@ const SCREENS = [
   "04-favorites",
   "05-karmic",
   "06-history",
-  "07-die",
+  "07-table",
   "08-appearance",
 ] as const;
 

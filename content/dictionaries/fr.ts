@@ -443,8 +443,8 @@ const primzTerms: LegalDocument = {
 const lancePrivacy: LegalDocument = {
   eyebrow: "Lancé",
   title: "Politique de confidentialité",
-  updated: "19 octobre 2026",
-  lead: "Comment l’application de dés Lancé traite les informations : votre partie reste sur votre téléphone, et seuls des rapports de plantage nous sont envoyés.",
+  updated: "2 décembre 2026",
+  lead: "Comment l’application de dés Lancé traite les informations : votre partie reste sur votre téléphone, Jouer ensemble passe d’un téléphone à l’autre, et seuls les rapports d’erreur et les problèmes que vous signalez nous parviennent.",
   translationNote:
     "Version française de ce document. La [version anglaise](/lance/privacy) est également disponible.",
   sections: [
@@ -456,7 +456,7 @@ const lancePrivacy: LegalDocument = {
           p: "La présente politique de confidentialité décrit la manière dont l’application mobile **Lancé** (« l’Application ») traite les informations lorsque vous l’utilisez, sur iOS et Android. Lancé est éditée par **Code and Sorcery**, SASU immatriculée en France (« nous »), responsable des traitements de données personnelles décrits ici.",
         },
         {
-          p: "Lancé est un plateau de dés en 3D : vous lancez les dés d’un geste, d’un glissement ou d’un toucher, composez vos lancers et gardez favoris et historique. Elle fonctionne sans compte, et tout ce que vous faites en partie reste sur votre appareil. Cette politique couvre l’Application.",
+          p: "Lancé est un plateau de dés en 3D : vous lancez les dés d’un toucher, d’un glissement ou d’une secousse, composez vos lancers, gardez favoris et historique, et pouvez jouer ensemble avec les téléphones proches. Elle fonctionne sans compte, et tout ce que vous faites en partie reste sur votre appareil. Cette politique couvre l’Application.",
         },
       ],
     },
@@ -472,9 +472,9 @@ const lancePrivacy: LegalDocument = {
             "**Lancers et historique** : les dés lancés, leurs résultats et leur date ;",
             "**Favoris** : les lancers que vous enregistrez, avec leurs dés, bonus et options ;",
             "**Mode Harmonisé** : l’état des sacs de probabilités qui équilibrent les résultats dans ce mode ;",
-            "**Collection** : les dés et plateaux que vous possédez et ceux que vous avez équipés ;",
+            "**Sets** : les dés et plateaux que vous possédez, ceux que vous avez équipés, et les sets que vous avez débloqués avec des bons ;",
             "**Journal des achats** : pour chaque achat, l’article, sa référence auprès du store, son état et, lorsque le store les fournit, sa date, son montant et ses remboursements, tels qu’affichés dans la page Achats ;",
-            "**Réglages** : langue, apparence, lancer en secouant, vibrations et préférences d’affichage.",
+            "**Réglages** : langue, apparence, lancer en secouant, vibrations, préférences d’affichage et le pseudo que vous utilisez dans Jouer ensemble.",
           ],
         },
         {
@@ -484,13 +484,25 @@ const lancePrivacy: LegalDocument = {
     },
     {
       id: "motion",
-      heading: "Capteurs de mouvement et autorisations",
+      heading: "Mouvement, Bluetooth et autorisations",
       blocks: [
         {
-          p: "Lancé lit les **capteurs de mouvement** de votre téléphone (accéléromètre et gyroscope) pour qu’une secousse lance les dés. Le mouvement est traité en temps réel sur l’appareil, pour animer les dés, et n’est jamais enregistré ni transmis. Vous pouvez désactiver le lancer en secouant dans Réglages ; le bouton Lancer et le glissement fonctionnent sans lui.",
+          p: "Le lancer en secouant reste désactivé tant que vous ne l’activez pas dans Réglages. Activé, il fait lire à Lancé les **capteurs de mouvement** de votre téléphone (accéléromètre et gyroscope) pour qu’une secousse lance les dés. Le mouvement est traité en temps réel sur l’appareil, pour animer les dés, et n’est jamais enregistré ni transmis. Le bouton Lancer et le glissement fonctionnent sans lui.",
         },
         {
-          p: "L’Application ne demande accès ni à votre position, ni à vos contacts, photos, appareil photo ou micro. Sur Android, elle déclare uniquement l’accès au réseau, pour les échanges décrits ci-dessous, la permission de facturation de Google Play, pour les achats, et la vibration, pour le retour haptique, que vous pouvez couper dans Réglages.",
+          p: "Jouer ensemble utilise le **Bluetooth** (voir ci-dessous). iOS demande l’accès au Bluetooth la première fois que vous ouvrez Jouer ensemble ; à partir d’Android 12, l’Application demande l’autorisation « Appareils à proximité », déclarée de sorte que le Bluetooth ne serve jamais à déduire votre position. L’Application ne demande accès ni à votre position, ni à vos contacts, photos, appareil photo ou micro. Sur Android, elle déclare l’accès au réseau, pour les échanges décrits ci-dessous, la permission de facturation de Google Play, pour les achats, le Bluetooth, pour Jouer ensemble, et la vibration, pour le retour haptique, que vous pouvez couper dans Réglages.",
+        },
+      ],
+    },
+    {
+      id: "play-together",
+      heading: "Jouer ensemble",
+      blocks: [
+        {
+          p: "**Jouer ensemble** relie dans un salon des téléphones proches les uns des autres, en Bluetooth Low Energy, sans Internet ni serveur. Votre pseudo et vos lancers vont **directement aux téléphones de votre salon** ; rien n’est envoyé à Code and Sorcery ni à personne d’autre. Cela n’a lieu que lorsque vous êtes dans un salon, à votre demande.",
+        },
+        {
+          p: "Les lancers des autres joueurs restent dans la mémoire de l’Application et s’effacent quand vous quittez le salon : seuls vos propres lancers sont conservés, dans votre Historique. Le code d’un salon tient les tables voisines à l’écart, mais ne **chiffre pas** ce qui s’échange : un appareil proche à l’écoute du Bluetooth pourrait le capter, alors ne mettez rien de privé dans votre pseudo. Sur iOS, un salon reste relié écran verrouillé.",
         },
       ],
     },
@@ -505,22 +517,22 @@ const lancePrivacy: LegalDocument = {
     },
     {
       id: "crash-reports",
-      heading: "Rapports de plantage",
+      heading: "Rapports d’erreur",
       blocks: [
         {
-          p: "Lorsque l’Application rencontre une erreur inattendue ou plante, elle nous envoie un **rapport technique** pour que nous puissions trouver et corriger le problème. Un rapport contient :",
+          p: "Lorsque l’Application rencontre une erreur inattendue, plante ou se fige, elle nous envoie un **rapport technique** pour que nous puissions trouver et corriger le problème. Un rapport contient :",
         },
         {
           ul: [
             "le message d’erreur et sa pile d’appels (le code qui s’exécutait) et, pour une erreur d’affichage, le nom des composants d’écran concernés ;",
             "la version et le numéro de build de l’Application, et le fait que l’erreur l’ait fermée ou non ;",
             "le système d’exploitation et sa version, ainsi que le modèle de l’appareil sur Android, ou son type (téléphone ou tablette) sur iOS ;",
-            "pour un plantage survenu hors du code JavaScript de l’Application, le fil d’exécution concerné et la mémoire qu’elle utilisait ;",
+            "pour un plantage survenu hors du code JavaScript de l’Application, le fil d’exécution concerné et la mémoire qu’elle utilisait ; pour un plantage ou un gel, l’écran affiché et, pour un gel, sa durée ;",
             "l’heure de l’erreur.",
           ],
         },
         {
-          p: "Un rapport ne contient **aucune donnée de jeu** (ni lancers, ni favoris, ni achats), aucun identifiant vous concernant ou concernant votre appareil, et aucune information de compte. Une erreur est envoyée au moment où elle survient ; un plantage que l’Application n’a pas pu signaler à temps part au lancement suivant. Sur iOS, ces plantages sont remis à l’Application par MetricKit, le service de diagnostic d’Apple. L’Application limite le nombre de rapports envoyés et ne signale qu’une fois une erreur qui se répète.",
+          p: "Un rapport ne contient **aucune donnée de jeu** (ni lancers, ni favoris, ni achats), aucun identifiant vous concernant ou concernant votre appareil, et aucune information de compte. Une erreur est envoyée au moment où elle survient, un gel une fois qu’il prend fin ; un plantage ou un gel que l’Application n’a pas pu signaler à temps part au lancement suivant. Sur iOS, ces plantages sont remis à l’Application par MetricKit, le service de diagnostic d’Apple. L’Application limite le nombre de rapports envoyés et ne signale qu’une fois une erreur qui se répète.",
         },
         {
           p: "Les rapports transitent par une connexion chiffrée (HTTPS) vers un canal privé de **Discord**, messagerie exploitée par Discord Inc. (États-Unis), que nous utilisons pour les recevoir. Comme tout serveur qui reçoit une requête sur Internet, Discord reçoit l’adresse IP de la connexion, dans le cadre de sa propre [politique de confidentialité](https://discord.com/privacy).",
@@ -531,11 +543,23 @@ const lancePrivacy: LegalDocument = {
       ],
     },
     {
-      id: "purchases",
-      heading: "Achats de collections",
+      id: "problem-reports",
+      heading: "Signalements de problème",
       blocks: [
         {
-          p: "Certains dés et plateaux sont vendus sous forme d’achats intégrés définitifs. **Le paiement est entièrement géré par Google Play ou l’App Store**, qui traitent vos coordonnées bancaires et la preuve d’achat selon leurs propres règles. L’Application vérifie, confirme et restaure vos achats **sur votre appareil, directement auprès du store** ; **aucune information d’achat n’est envoyée à Code and Sorcery**, qui n’en conserve aucune copie. Un article remboursé ou révoqué par le store est retiré à la vérification suivante. Le journal des achats affiché dans l’Application reste sur votre appareil.",
+          p: "Depuis Réglages, vous pouvez **signaler un problème**. Le signalement nous transmet le titre et la description que vous écrivez, la version et le numéro de build de l’Application, le système d’exploitation et sa version, le modèle de l’appareil sur Android ou son type sur iOS, la langue de l’Application et, **seulement si vous la donnez**, votre adresse e-mail pour que nous puissions vous répondre. L’Application vous montre ces informations avant l’envoi. Un signalement ne contient aucune donnée de jeu ni d’achat.",
+        },
+        {
+          p: "Les signalements transitent par une connexion chiffrée (HTTPS) vers le même canal privé Discord que les rapports d’erreur. Nous les traitons pour donner suite à votre signalement et vous répondre, à votre demande. Nous conservons un signalement le temps de le traiter et d’en assurer le suivi, et au plus **3 ans** après notre dernier échange.",
+        },
+      ],
+    },
+    {
+      id: "purchases",
+      heading: "Achats, abonnement et bons",
+      blocks: [
+        {
+          p: "Des sets de dés et de plateaux sont vendus sous forme d’achats intégrés définitifs, et un abonnement prête tous les sets en vente tant qu’il est actif. **Le paiement et le renouvellement sont entièrement gérés par Google Play ou l’App Store**, qui traitent vos coordonnées bancaires et la preuve d’achat selon leurs propres règles. L’Application vérifie, confirme et restaure vos achats et votre abonnement **sur votre appareil, directement auprès du store** ; **aucune information d’achat n’est envoyée à Code and Sorcery**, qui n’en conserve aucune copie. Un article remboursé ou révoqué par le store est retiré à la vérification suivante ; quand l’abonnement prend fin, seuls les sets qu’il prêtait sont retirés. Les bons, et les sets que vous débloquez avec eux, sont comptés et enregistrés sur votre appareil uniquement. Le journal des achats affiché dans l’Application reste sur votre appareil.",
         },
       ],
     },
@@ -574,7 +598,8 @@ const lancePrivacy: LegalDocument = {
           ul: [
             "**Code and Sorcery**, qui développe et exploite l’Application ;",
             "**Google** et **Apple**, pour le paiement, la vérification des achats, les mises à jour et les services de leurs stores ;",
-            "**Discord**, qui nous achemine les rapports de plantage.",
+            "**Discord**, qui nous achemine les rapports d’erreur et les signalements ;",
+            "**les joueurs de votre salon Jouer ensemble**, qui reçoivent votre pseudo et vos lancers directement depuis votre téléphone.",
           ],
         },
         {
@@ -598,7 +623,9 @@ const lancePrivacy: LegalDocument = {
         {
           ul: [
             "**Données sur votre appareil** : jusqu’à ce que vous les effaciez dans l’Application ou que vous la désinstalliez ;",
-            "**Rapports de plantage** : 12 mois au plus ;",
+            "**Rapports d’erreur** : 12 mois au plus ;",
+            "**Signalements de problème** : 3 ans au plus après notre dernier échange ;",
+            "**Lancers des autres joueurs dans Jouer ensemble** : jusqu’à ce que vous quittiez le salon ;",
             "**Vos messages** : 3 ans au plus après notre dernier échange.",
           ],
         },
@@ -609,13 +636,13 @@ const lancePrivacy: LegalDocument = {
       heading: "Vos choix et vos droits",
       blocks: [
         {
-          p: "Dans l’Application, vous pouvez désactiver le lancer en secouant et les vibrations dans Réglages, et effacer les lancers enregistrés depuis Historique. Effacer l’historique ne réinitialise pas les sacs du mode Harmonisé et ne retire pas vos achats. Désinstaller l’Application supprime ses données locales ; vos achats peuvent ensuite être restaurés avec le même compte du store.",
+          p: "Dans l’Application, vous pouvez activer ou désactiver le lancer en secouant et les vibrations dans Réglages, et effacer les lancers enregistrés depuis Historique. Effacer l’historique ne réinitialise pas les sacs du mode Harmonisé et ne retire pas vos achats. Désinstaller l’Application supprime ses données locales ; vos achats peuvent ensuite être restaurés avec le même compte du store.",
         },
         {
           p: "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez d’un droit d’accès, de rectification et d’effacement de vos données, d’un droit à la limitation et d’opposition à leur traitement et, le cas échéant, d’un droit à la portabilité. Vous pouvez aussi définir des directives relatives au sort de vos données après votre décès. Pour exercer ces droits, écrivez à [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr) ; nous répondons dans un délai d’un mois.",
         },
         {
-          p: "Lancé n’a pas de compte et ne nous transmet aucune donnée d’achat : les seules données que nous détenons sont les rapports de plantage, qui ne contiennent aucun identifiant, et les e-mails que vous nous envoyez. Vos achats sont gérés par Google Play ou l’App Store : pour exercer vos droits à leur sujet, adressez-vous à Google ou à Apple.",
+          p: "Lancé n’a pas de compte et ne nous transmet aucune donnée d’achat : les seules données que nous détenons sont les rapports d’erreur, qui ne contiennent aucun identifiant, les signalements que vous envoyez et vos e-mails. Pour exercer vos droits sur un signalement, indiquez-nous l’adresse e-mail qu’il portait, ou son titre et sa date. Vos achats sont gérés par Google Play ou l’App Store : pour exercer vos droits à leur sujet, adressez-vous à Google ou à Apple.",
         },
         {
           p: "Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la **CNIL** ([cnil.fr](https://www.cnil.fr)) ou de l’autorité de protection des données de votre pays de résidence.",
@@ -631,8 +658,10 @@ const lancePrivacy: LegalDocument = {
         },
         {
           ul: [
-            "**Les données sur votre appareil** (lancers, favoris, sacs, réglages, journal des achats) ne nous parviennent jamais : effacez l’historique dans l’Application, ou désinstallez-la pour tout supprimer.",
-            "**Les rapports de plantage** ne contiennent aucun identifiant : nous ne pouvons pas retrouver ceux qui vous concernent. Ils sont supprimés automatiquement au plus tard 12 mois après leur réception.",
+            "**Les données sur votre appareil** (lancers, favoris, sacs, réglages, sets débloqués avec des bons, journal des achats) ne nous parviennent jamais : effacez l’historique dans l’Application, ou désinstallez-la pour tout supprimer.",
+            "**Les rapports d’erreur** ne contiennent aucun identifiant : nous ne pouvons pas retrouver ceux qui vous concernent. Ils sont supprimés automatiquement au plus tard 12 mois après leur réception.",
+            "**Les signalements de problème** : écrivez-nous avec l’adresse e-mail que portait le signalement, ou son titre et sa date. Nous le supprimons et vous le confirmons dans le mois qui suit.",
+            "**Jouer ensemble** : les lancers des autres joueurs s’effacent quand vous quittez le salon. Ceux que vous avez envoyés ne restent sur les autres téléphones que jusqu’à ce que leurs joueurs le quittent.",
             "**Vos e-mails** : écrivez à [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr) avec l’objet « Lancé – suppression de données ». Nous supprimons nos échanges et vous le confirmons dans le mois qui suit.",
             "**Vos achats** sont conservés par Google Play ou l’App Store, selon leurs propres règles : nous n’en détenons aucune copie.",
           ],
@@ -653,7 +682,7 @@ const lancePrivacy: LegalDocument = {
       heading: "Sécurité",
       blocks: [
         {
-          p: "Les rapports de plantage sont transmis par une connexion chiffrée (HTTPS). Les données locales restent dans l’espace privé de l’Application sur votre appareil, et les achats sont vérifiés auprès du store par les services de facturation du système. Aucune méthode de stockage ou de transmission n’est sûre à 100 % : protégez votre appareil par un verrouillage d’écran et maintenez son système à jour.",
+          p: "Les rapports d’erreur et les signalements sont transmis par une connexion chiffrée (HTTPS). Les échanges de Jouer ensemble entre téléphones ne sont pas chiffrés (voir Jouer ensemble). Les données locales restent dans l’espace privé de l’Application sur votre appareil, et les achats sont vérifiés auprès du store par les services de facturation du système. Aucune méthode de stockage ou de transmission n’est sûre à 100 % : protégez votre appareil par un verrouillage d’écran et maintenez son système à jour.",
         },
       ],
     },
@@ -806,7 +835,7 @@ const lanceTerms: LegalDocument = {
       heading: "Secouer sans risque",
       blocks: [
         {
-          p: "Lancer en secouant, c’est bouger votre téléphone. Tenez-le fermement et faites attention aux personnes et aux objets autour de vous. Le bouton Lancer et le glissement jettent les dés tout aussi bien, et le lancer par secousse se désactive dans Réglages. Vous restez responsable de la façon dont vous manipulez votre téléphone.",
+          p: "Lancer en secouant, option à activer dans Réglages, c’est bouger votre téléphone. Tenez-le fermement et faites attention aux personnes et aux objets autour de vous. Le bouton Lancer et le glissement jettent les dés tout aussi bien. Vous restez responsable de la façon dont vous manipulez votre téléphone.",
         },
       ],
     },
@@ -952,7 +981,7 @@ const legalIndexGroups: LegalIndexGroup[] = [
         entries: [
           {
             title: "Politique de confidentialité",
-            body: "Ce qui reste sur le téléphone, la seule chose qu’il nous envoie, et comment la supprimer.",
+            body: "Ce qui reste sur le téléphone, ce qui nous parvient et parvient aux autres joueurs, et comment le supprimer.",
             path: "/lance/privacy",
           },
           {
@@ -1095,7 +1124,7 @@ export const fr: Dictionary = {
       lance: {
         tagline: "Tous vos dés, dans votre poche.",
         summary:
-          "Un plateau de dés avec une vraie physique : D4 à D100 lancés d’une secousse, d’un glissement ou d’un toucher, lancers composés avec bonus, avantage et dés gardés, favoris et historique conservés sur le téléphone. Aucun compte, aucune publicité.",
+          "Un plateau de dés avec une vraie physique : D4 à D100 lancés d’un toucher, d’un glissement ou d’une secousse, lancers composés avec bonus, avantage et dés gardés, favoris et historique conservés sur le téléphone, et un salon pour jouer ensemble entre téléphones proches. Aucun compte, aucune publicité.",
       },
     },
     forgeTitle: "Encore sur l’enclume",
@@ -1231,7 +1260,7 @@ export const fr: Dictionary = {
 
   lance: {
     eyebrow: "iOS & Android",
-    lead: "Un lanceur de dés 3D pour le jeu de rôle et les jeux de plateau. Les dés roulent vraiment sur un plateau, du D4 au D100, et vos jets, vos favoris et votre historique restent sur votre téléphone. Sans compte, sans publicité.",
+    lead: "Un lanceur de dés 3D pour le jeu de rôle et les jeux de plateau. Les dés roulent vraiment sur un plateau, du D4 au D100, vos jets, vos favoris et votre historique restent sur votre téléphone, et vos amis autour de la table vous rejoignent, chacun sur son téléphone. Sans compte, sans publicité.",
     statusTitle: "Pas encore sur les stores",
     statusBody:
       "Lancé se prépare pour Google Play et l’App Store. Sa politique de confidentialité et ses conditions d’utilisation sont déjà publiées ici, pour que les stores pointent vers des adresses stables dès le premier jour.",
@@ -1240,33 +1269,33 @@ export const fr: Dictionary = {
     previous: "Écran précédent",
     next: "Écran suivant",
     gallery: [
-      "Tous vos dés, dans votre poche : un D20, un D6 gardé et un D4 sur le plateau, 29 avec un bonus de +3.",
-      "Du D4 au D100, avec bonus et avantage : un lancer composé d’un D4, d’un D6 et d’un D20.",
-      "Les réussites critiques se fêtent : un 20 naturel sur le D20.",
+      "Tous vos dés, dans votre poche : un D20 ivoire, un D6 émeraude gardé et un D4 sur le plateau, 29 avec un bonus de +3.",
+      "Du D4 au D100, avec bonus et avantage : le choix des dés d’un lancer, un D4, un D6 et un D20 dans un même groupe.",
+      "Les réussites critiques se fêtent : un 20 naturel sur le D20, dans un éclat de lumière.",
       "Vos jets habituels à portée de main : attaque à l’épée avec avantage, dégâts de feu, initiative.",
-      "Physique ou Harmonisé, choisissez votre hasard : le mode Harmonisé tire dans deux sacs de valeurs.",
+      "Physique ou Harmonisé, choisissez votre hasard : le mode Harmonisé tire chaque résultat dans deux sacs de valeurs.",
       "Chaque lancer a son histoire : les lancers d’aujourd’hui et d’hier, avec le mode de chacun.",
-      "Gardez un dé, relancez les autres : les actions d’un D6, garder, relancer ou changer son apparence.",
+      "Jouez ensemble, chacun sur son téléphone : la table de Camille, quatre joueurs et les lancers du salon.",
       "Clair ou sombre, à votre goût : les réglages d’apparence en thème sombre.",
     ],
     pillarsTitle: "L’idée",
     pillars: [
       {
         title: "Des dés qui roulent vraiment",
-        body: "Touchez Lancer, glissez le doigt sur le plateau ou secouez le téléphone. Les dés rebondissent, se cognent et s’arrêtent : la face du dessus donne le résultat.",
+        body: "Touchez Lancer, glissez le doigt sur le plateau ou, une fois l’option activée, secouez le téléphone. Les dés rebondissent, se cognent et s’arrêtent : la face du dessus donne le résultat.",
       },
       {
         title: "Vos jets, à votre façon",
-        body: "Composez jusqu’à 12 dés du D4 au D100, ajoutez un bonus, lancez le D20 avec avantage ou désavantage, gardez les bons dés et relancez les autres.",
+        body: "Mélangez des dés du D4 au D100 dans un même lancer, ajoutez un bonus, lancez le D20 avec avantage ou désavantage, gardez les bons dés et relancez les autres.",
       },
       {
-        title: "Rien ne quitte le téléphone",
-        body: "Sans compte ni publicité. Jets, favoris et historique restent sur l’appareil ; la seule chose que l’app nous envoie, c’est un rapport de plantage.",
+        title: "Votre partie reste à vous",
+        body: "Sans compte, sans publicité, sans besoin de réseau. Jets, favoris et historique restent sur l’appareil, et Jouer ensemble passe d’un téléphone à l’autre. Seuls les rapports d’erreur, et les problèmes que vous choisissez de signaler, nous parviennent.",
       },
     ],
     featuresTitle: "Dans l’app",
     features: [
-      { title: "Du D4 au D100", body: "Sept types de dés, jusqu’à 12 par lancer." },
+      { title: "Du D4 au D100", body: "Sept types de dés, à combiner dans un lancer." },
       { title: "Bonus & avantage", body: "Modificateurs, avantage et désavantage." },
       { title: "Garder & relancer", body: "Gardez les bons dés, relancez les autres." },
       { title: "Favoris", body: "Vos jets habituels, nommés, à un toucher." },
@@ -1276,8 +1305,8 @@ export const fr: Dictionary = {
       { title: "Critiques", body: "Réussites et échecs critiques mis en valeur." },
       { title: "Clair & sombre", body: "Deux thèmes, ou celui du système." },
       { title: "Accessibilité", body: "Grands résultats, contraste renforcé, un bouton pour chaque geste." },
-      { title: "Hors ligne", body: "Fonctionne sans réseau." },
-      { title: "Collections", body: "Sets de dés et plateaux, achetés une fois, sans changer le hasard." },
+      { title: "Jouer ensemble", body: "Un salon en Bluetooth, chacun sur son téléphone." },
+      { title: "Sets & plateaux", body: "Certains inclus, d’autres en boutique, sans changer le hasard." },
     ],
     legalTitle: "Mentions légales",
     legalBody:

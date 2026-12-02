@@ -438,8 +438,8 @@ const primzTerms: LegalDocument = {
 const lancePrivacy: LegalDocument = {
   eyebrow: "Lancé",
   title: "Privacy Policy",
-  updated: "October 19, 2026",
-  lead: "How the Lancé dice app handles information: your game stays on your phone, and only crash reports are ever sent to us.",
+  updated: "December 2, 2026",
+  lead: "How the Lancé dice app handles information: your game stays on your phone, Play together goes from phone to phone, and only error reports and the problems you report reach us.",
   sections: [
     {
       id: "introduction",
@@ -449,7 +449,7 @@ const lancePrivacy: LegalDocument = {
           p: "This Privacy Policy describes how the mobile application **Lancé** (“the App”) handles information when you use it, on iOS and Android. Lancé is published by **Code and Sorcery**, a SASU registered in France (“we,” “us,” or “our”), which is the controller of the personal data described here.",
         },
         {
-          p: "Lancé is a 3D dice tray: you throw dice with a shake, a swipe or a tap, compose rolls, and keep favorites and a history. It works without an account, and everything you do in a game stays on your device. This policy covers the App.",
+          p: "Lancé is a 3D dice tray: you throw dice with a tap, a swipe or a shake, compose rolls, keep favorites and a history, and can play together with nearby phones. It works without an account, and everything you do in a game stays on your device. This policy covers the App.",
         },
       ],
     },
@@ -465,9 +465,9 @@ const lancePrivacy: LegalDocument = {
             "**Rolls and history**: the dice you threw, their results and when;",
             "**Favorites**: the rolls you saved, with their dice, bonus and options;",
             "**Harmonized mode**: the state of the probability bags that balance results in this mode;",
-            "**Collection**: the dice and trays you own and the ones you have equipped;",
+            "**Sets**: the dice and trays you own, the ones you have equipped, and the sets you unlocked with vouchers;",
             "**Purchase journal**: for each purchase, the item, its store reference, its status and, when the store provides them, its date, amount and refunds, as shown on the Purchases page;",
-            "**Settings**: language, appearance, shake to roll, vibration and display preferences.",
+            "**Settings**: language, appearance, shake to roll, vibration, display preferences and the nickname you use in Play together.",
           ],
         },
         {
@@ -477,13 +477,25 @@ const lancePrivacy: LegalDocument = {
     },
     {
       id: "motion",
-      heading: "Motion sensors and permissions",
+      heading: "Motion, Bluetooth and permissions",
       blocks: [
         {
-          p: "Lancé reads your phone’s **motion sensors** (accelerometer and gyroscope) so that a shake throws the dice. Motion is processed in real time on the device, to move the dice, and is never recorded or sent anywhere. You can turn shake to roll off in Settings; the Roll button and the swipe keep working without it.",
+          p: "Shake to roll is off until you turn it on in Settings. When it is on, Lancé reads your phone’s **motion sensors** (accelerometer and gyroscope) so that a shake throws the dice. Motion is processed in real time on the device, to move the dice, and is never recorded or sent anywhere. The Roll button and the swipe work without it.",
         },
         {
-          p: "The App does not ask for access to your location, contacts, photos, camera or microphone. On Android, it only declares network access, for the exchanges described below, Google Play’s billing permission, for purchases, and vibration, for haptic feedback, which you can turn off in Settings.",
+          p: "Play together uses **Bluetooth** (see below). iOS asks for Bluetooth access the first time you open Play together; on Android 12 and later, the App asks for the Nearby devices permission, declared so that Bluetooth is never used to work out your location. The App does not ask for access to your location, contacts, photos, camera or microphone. On Android, it declares network access, for the exchanges described below, Google Play’s billing permission, for purchases, Bluetooth, for Play together, and vibration, for haptic feedback, which you can turn off in Settings.",
+        },
+      ],
+    },
+    {
+      id: "play-together",
+      heading: "Play together",
+      blocks: [
+        {
+          p: "**Play together** links phones close to one another into a room, over Bluetooth Low Energy, without the internet and without any server. Your nickname and your rolls go **directly to the phones in your room**; nothing is sent to Code and Sorcery or to anyone else. This happens only while you are in a room, at your request.",
+        },
+        {
+          p: "Other players’ rolls stay in the App’s memory and are cleared when you leave the room: only your own rolls are kept, in your History. A room’s code keeps neighboring tables apart but does **not encrypt** what is exchanged, so a nearby device listening on Bluetooth could pick it up: put nothing private in your nickname. On iOS, a room stays connected while the screen is locked.",
         },
       ],
     },
@@ -498,22 +510,22 @@ const lancePrivacy: LegalDocument = {
     },
     {
       id: "crash-reports",
-      heading: "Crash reports",
+      heading: "Error reports",
       blocks: [
         {
-          p: "When the App hits an unexpected error or crashes, it sends us a **technical report** so that we can find and fix the bug. A report contains:",
+          p: "When the App hits an unexpected error, crashes or freezes, it sends us a **technical report** so that we can find and fix the bug. A report contains:",
         },
         {
           ul: [
             "the error message and its stack trace (the code that was running) and, for a display error, the names of the screen components involved;",
             "the App’s version and build number, and whether the error closed the App;",
             "the operating system and its version, and the device model on Android or the device type (phone or tablet) on iOS;",
-            "for a crash outside the App’s JavaScript code, the thread involved and the memory the App was using;",
+            "for a crash outside the App’s JavaScript code, the thread involved and the memory the App was using; for a crash or a freeze, the screen on display and, for a freeze, how long it lasted;",
             "the time of the error.",
           ],
         },
         {
-          p: "A report contains **no game data** (no rolls, favorites or purchases), no identifier of you or of your device, and no account information. An error is sent as it happens; a crash the App could not report in time is sent at the next launch. On iOS, those crashes are handed to the App by MetricKit, Apple’s diagnostics service. The App limits how many reports it sends, and reports an error that keeps repeating only once.",
+          p: "A report contains **no game data** (no rolls, favorites or purchases), no identifier of you or of your device, and no account information. An error is sent as it happens, a freeze once it ends; a crash or freeze the App could not report in time is sent at the next launch. On iOS, those crashes are handed to the App by MetricKit, Apple’s diagnostics service. The App limits how many reports it sends, and reports an error that keeps repeating only once.",
         },
         {
           p: "Reports travel over an encrypted connection (HTTPS) to a private channel on **Discord**, a messaging service operated by Discord Inc. (United States), which we use to receive them. Like any server receiving a request over the internet, Discord receives the IP address of the connection, under its own [privacy policy](https://discord.com/privacy).",
@@ -524,11 +536,23 @@ const lancePrivacy: LegalDocument = {
       ],
     },
     {
-      id: "purchases",
-      heading: "Purchases of collections",
+      id: "problem-reports",
+      heading: "Problem reports",
       blocks: [
         {
-          p: "Some dice and trays are sold as one-time in-app purchases. **Payment is handled entirely by Google Play or the App Store**, which process your card details and the purchase proof under their own policies. The App checks, confirms and restores your purchases **on your device, directly with the store**; **no purchase information is sent to Code and Sorcery**, which keeps no copy of it. An item refunded or revoked by the store is withdrawn at the next check. The purchase journal shown in the App stays on your device.",
+          p: "From Settings, you can **report a problem**. The report sends us the title and description you write, the App’s version and build, the operating system and its version, the device model on Android or the device type on iOS, the language the App uses and, **only if you give it**, your email address so that we can answer you. The App shows you this information before you send it. A report carries no game or purchase data.",
+        },
+        {
+          p: "Reports travel over an encrypted connection (HTTPS) to the same private Discord channel as error reports. We process them to handle your report and answer you, at your request. We keep a report for as long as it takes to handle it and its follow-up, and no longer than **3 years** after our last exchange.",
+        },
+      ],
+    },
+    {
+      id: "purchases",
+      heading: "Purchases, subscription and vouchers",
+      blocks: [
+        {
+          p: "Sets of dice and trays are sold as one-time in-app purchases, and a subscription lends every set on sale while it is active. **Payment and renewal are handled entirely by Google Play or the App Store**, which process your card details and the purchase proof under their own policies. The App checks, confirms and restores your purchases and subscription **on your device, directly with the store**; **no purchase information is sent to Code and Sorcery**, which keeps no copy of it. An item refunded or revoked by the store is withdrawn at the next check; when the subscription ends, only the sets it lent are withdrawn. Vouchers, and the sets you unlock with them, are counted and recorded on your device only. The purchase journal shown in the App stays on your device.",
         },
       ],
     },
@@ -567,7 +591,8 @@ const lancePrivacy: LegalDocument = {
           ul: [
             "**Code and Sorcery**, which develops and operates the App;",
             "**Google** and **Apple**, for payments, purchase verification, updates and the services of their stores;",
-            "**Discord**, which carries crash reports to us.",
+            "**Discord**, which carries error and problem reports to us;",
+            "**the players in your Play together room**, who receive your nickname and rolls straight from your phone.",
           ],
         },
         {
@@ -591,7 +616,9 @@ const lancePrivacy: LegalDocument = {
         {
           ul: [
             "**Data on your device**: until you clear them in the App or uninstall it;",
-            "**Crash reports**: 12 months at most;",
+            "**Error reports**: 12 months at most;",
+            "**Problem reports**: 3 years at most after our last exchange;",
+            "**Other players’ rolls in Play together**: until you leave the room;",
             "**Your messages**: 3 years at most after our last exchange.",
           ],
         },
@@ -602,13 +629,13 @@ const lancePrivacy: LegalDocument = {
       heading: "Your choices and rights",
       blocks: [
         {
-          p: "In the App, you can turn off shake to roll and vibration in Settings, and clear saved rolls from History. Clearing history does not reset the bags of Harmonized mode and does not remove your purchases. Uninstalling the App deletes its local data; your purchases can then be restored with the same store account.",
+          p: "In the App, you can turn shake to roll and vibration on or off in Settings, and clear saved rolls from History. Clearing history does not reset the bags of Harmonized mode and does not remove your purchases. Uninstalling the App deletes its local data; your purchases can then be restored with the same store account.",
         },
         {
           p: "Under the GDPR and French data protection law, you have the right to access, rectify and erase your personal data, to restrict or object to its processing and, where it applies, to data portability. You can also give instructions on what happens to your data after your death. To exercise these rights, write to [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr); we answer within one month.",
         },
         {
-          p: "Lancé has no account and sends us no purchase data: the only data we hold are crash reports, which carry no identifier, and the emails you send us. Your purchases are managed by Google Play or the App Store: to exercise your rights over them, contact Google or Apple.",
+          p: "Lancé has no account and sends us no purchase data: the only data we hold are error reports, which carry no identifier, the problem reports you send, and your emails. To exercise your rights over a problem report, give us the email address it carried, or its title and date. Your purchases are managed by Google Play or the App Store: to exercise your rights over them, contact Google or Apple.",
         },
         {
           p: "If you believe your rights are not being respected, you can lodge a complaint with the **CNIL**, the French data protection authority ([cnil.fr](https://www.cnil.fr)), or with the authority of the country where you live.",
@@ -624,8 +651,10 @@ const lancePrivacy: LegalDocument = {
         },
         {
           ul: [
-            "**Data on your device** (rolls, favorites, bags, settings, purchase journal) never reaches us: clear History in the App, or uninstall the App to delete all of it.",
-            "**Crash reports** carry no identifier, so we cannot find the ones that concern you. They are deleted automatically no later than 12 months after we receive them.",
+            "**Data on your device** (rolls, favorites, bags, settings, sets unlocked with vouchers, purchase journal) never reaches us: clear History in the App, or uninstall the App to delete all of it.",
+            "**Error reports** carry no identifier, so we cannot find the ones that concern you. They are deleted automatically no later than 12 months after we receive them.",
+            "**Problem reports**: write to us with the email address the report carried, or its title and date. We delete it and confirm it to you within one month.",
+            "**Play together**: other players’ rolls are cleared when you leave the room. The rolls you sent stay on the other phones only until their players leave it.",
             "**Your emails**: write to [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr) with the subject “Lancé – data deletion”. We delete our exchanges and confirm it to you within one month.",
             "**Your purchases** are kept by Google Play or the App Store, under their own policies: we hold no copy of them.",
           ],
@@ -646,7 +675,7 @@ const lancePrivacy: LegalDocument = {
       heading: "Security",
       blocks: [
         {
-          p: "Crash reports are sent over an encrypted connection (HTTPS). Local data stay in the App’s private storage on your device, and purchases are checked with the store through the system’s billing services. No method of storage or transmission is 100% secure: protect your device with a screen lock and keep its system up to date.",
+          p: "Error and problem reports are sent over an encrypted connection (HTTPS). Play together exchanges between phones are not encrypted (see Play together). Local data stay in the App’s private storage on your device, and purchases are checked with the store through the system’s billing services. No method of storage or transmission is 100% secure: protect your device with a screen lock and keep its system up to date.",
         },
       ],
     },
@@ -715,10 +744,10 @@ const lanceTerms: LegalDocument = {
     },
     {
       id: "license",
-      heading: "Your licence to use the App",
+      heading: "Your license to use the App",
       blocks: [
         {
-          p: "Subject to these Terms and to the rules of your app store, we grant you a **personal, non-exclusive, non-transferable and revocable** licence to use the App for your own play. Showing the App while you play, including in videos or live streams of your games, is part of that use.",
+          p: "Subject to these Terms and to the rules of your app store, we grant you a **personal, non-exclusive, non-transferable and revocable** license to use the App for your own play. Showing the App while you play, including in videos or live streams of your games, is part of that use.",
         },
         { p: "You may not, without our written permission:" },
         {
@@ -788,7 +817,7 @@ const lanceTerms: LegalDocument = {
           p: "**Play together** links nearby phones over Bluetooth into a room, without the internet or a server. The players in your room see your nickname and your rolls.",
         },
         {
-          p: "Choose a nickname that offends no one and impersonates no one, and play fair. What players exchange goes straight from phone to phone: we neither see nor moderate it. A room’s code keeps neighbouring tables apart but does not encrypt what is exchanged, so do not share anything private there.",
+          p: "Choose a nickname that offends no one and impersonates no one, and play fair. What players exchange goes straight from phone to phone: we neither see nor moderate it. A room’s code keeps neighboring tables apart but does not encrypt what is exchanged, so do not share anything private there.",
         },
       ],
     },
@@ -797,7 +826,7 @@ const lanceTerms: LegalDocument = {
       heading: "Shaking safely",
       blocks: [
         {
-          p: "Shake to roll means moving your phone. Hold it firmly and mind the people and objects around you. The Roll button and the swipe throw the dice just as well, and shake to roll can be turned off in Settings. You remain responsible for how you handle your phone.",
+          p: "Shake to roll, which you turn on in Settings, means moving your phone. Hold it firmly and mind the people and objects around you. The Roll button and the swipe throw the dice just as well. You remain responsible for how you handle your phone.",
         },
       ],
     },
@@ -827,7 +856,7 @@ const lanceTerms: LegalDocument = {
       heading: "Intellectual property",
       blocks: [
         {
-          p: "The App, its name and logo, its dice, trays, 3D models, textures, sounds, texts and code belong to Code and Sorcery or to its licensors, and are protected by intellectual property law. The open-source components the App uses, and their licences, are listed in the App under Licenses and credits.",
+          p: "The App, its name and logo, its dice, trays, 3D models, textures, sounds, texts and code belong to Code and Sorcery or to its licensors, and are protected by intellectual property law. The open-source components the App uses, and their licenses, are listed in the App under Licenses and credits.",
         },
         {
           p: "Buying a set gives you the right to use it in the App, not ownership of its design.",
@@ -943,7 +972,7 @@ const legalIndexGroups: LegalIndexGroup[] = [
         entries: [
           {
             title: "Privacy Policy",
-            body: "What stays on the phone, the one thing it sends us, and how to delete it.",
+            body: "What stays on the phone, what reaches us and the other players, and how to delete it.",
             path: "/lance/privacy",
           },
           {
@@ -1086,7 +1115,7 @@ export const en = {
       lance: {
         tagline: "All your dice, in your pocket.",
         summary:
-          "A dice tray with real physics: D4 to D100 thrown with a shake, a swipe or a tap, rolls composed with a bonus, advantage and held dice, favourites and history kept on the phone. No account, no ads.",
+          "A dice tray with real physics: D4 to D100 thrown with a tap, a swipe or a shake, rolls composed with a bonus, advantage and held dice, favourites and history kept on the phone, and a room to play together on nearby phones. No account, no ads.",
       },
     },
     forgeTitle: "Still on the anvil",
@@ -1222,7 +1251,7 @@ export const en = {
 
   lance: {
     eyebrow: "iOS & Android",
-    lead: "A 3D dice roller for tabletop RPGs and board games. The dice really roll across a tray, from D4 to D100, and your rolls, favorites and history stay on your phone. No account, no ads.",
+    lead: "A 3D dice roller for tabletop RPGs and board games. The dice really roll across a tray, from D4 to D100, your rolls, favorites and history stay on your phone, and nearby friends can join you, each on their own phone. No account, no ads.",
     statusTitle: "Not on the stores yet",
     statusBody:
       "Lancé is getting ready for Google Play and the App Store. Its privacy policy and terms of use are already published here, so the stores can point at stable addresses from day one.",
@@ -1231,33 +1260,33 @@ export const en = {
     previous: "Previous screen",
     next: "Next screen",
     gallery: [
-      "All your dice, in your pocket: a D20, a held D6 and a D4 on the tray, 29 with a +3 bonus.",
-      "D4 to D100, with bonus and advantage: a roll composed of a D4, a D6 and a D20.",
-      "Critical successes, celebrated: a natural 20 on the D20.",
+      "All your dice, in your pocket: an ivory D20, a held emerald D6 and a D4 on the tray, 29 with a +3 bonus.",
+      "D4 to D100, with bonus and advantage: choosing the dice of a roll, a D4, a D6 and a D20 in one group.",
+      "Critical successes, celebrated: a natural 20 on the D20, in a burst of light.",
       "Your usual rolls, one tap away: sword attack with advantage, fire damage, initiative.",
-      "Physical or Harmonized, choose your luck: the Harmonized mode draws from two bags of values.",
+      "Physical or Harmonized, choose your luck: Harmonized mode draws each result from two bags of values.",
       "Every roll has a story: today’s and yesterday’s rolls, with the mode of each.",
-      "Hold one die, reroll the others: a D6’s actions, hold, reroll or change its appearance.",
+      "Play together, each on their own phone: Camille’s table, four players and the rolls of the room.",
       "Light or dark, your choice: the appearance settings in the dark theme.",
     ],
     pillarsTitle: "The idea",
     pillars: [
       {
         title: "Dice that really roll",
-        body: "Tap Roll, swipe across the tray or shake the phone. The dice bounce, knock into each other and settle, and the face on top is your result.",
+        body: "Tap Roll, swipe across the tray or, once you turn it on, shake the phone. The dice bounce, knock into each other and settle, and the face on top is your result.",
       },
       {
         title: "Rolls the way you play",
-        body: "Compose up to 12 dice from D4 to D100, add a bonus, roll the D20 with advantage or disadvantage, hold the good dice and reroll the rest.",
+        body: "Mix dice from D4 to D100 in one roll, add a bonus, roll the D20 with advantage or disadvantage, hold the good dice and reroll the rest.",
       },
       {
-        title: "Nothing leaves the phone",
-        body: "No account and no ads. Rolls, favorites and history stay on the device; the only thing the app ever sends us is a crash report.",
+        title: "Your game stays yours",
+        body: "No account, no ads, no network needed. Rolls, favorites and history stay on the device, and Play together goes from phone to phone. Only error reports, and the problems you choose to report, ever reach us.",
       },
     ],
     featuresTitle: "Inside the app",
     features: [
-      { title: "D4 to D100", body: "Seven dice types, up to 12 per roll." },
+      { title: "D4 to D100", body: "Seven dice types, mixed in one roll." },
       { title: "Bonus & advantage", body: "Modifiers, advantage and disadvantage." },
       { title: "Hold & reroll", body: "Keep the good dice, throw the others." },
       { title: "Favorites", body: "Your usual rolls, named, one tap away." },
@@ -1267,8 +1296,8 @@ export const en = {
       { title: "Criticals", body: "Critical successes and failures stand out." },
       { title: "Light & dark", body: "Two themes, or follow the system." },
       { title: "Accessibility", body: "Larger results, more contrast, a button for every gesture." },
-      { title: "Offline", body: "Plays without a network." },
-      { title: "Collections", body: "Dice sets and trays, bought once, never changing the odds." },
+      { title: "Play together", body: "A room over Bluetooth, each on their own phone." },
+      { title: "Sets & trays", body: "Some included, more in the shop, never changing the odds." },
     ],
     legalTitle: "Legal",
     legalBody:
