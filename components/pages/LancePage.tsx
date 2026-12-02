@@ -3,6 +3,7 @@ import { ArrowRightIcon, LockIcon } from "@/components/Icons";
 import { AppIcon } from "@/components/site/AppIcon";
 import { AppShowcase } from "@/components/site/AppShowcase";
 import { FeatureGrid } from "@/components/site/FeatureGrid";
+import { LanceGlyph, type LanceGlyphName } from "@/components/site/LanceGlyphs";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { stagger } from "@/components/site/stagger";
@@ -26,6 +27,27 @@ const SCREENS = [
   "07-table",
   "08-appearance",
 ] as const;
+
+/**
+ * The app's own icon for each feature, in the copy's order: the die, the bonus
+ * sliders, the held die's lock, the favourite's star, history, the two chance
+ * modes, the critical's sparkle, the dark theme, accessibility, the table's
+ * players and the inventory.
+ */
+const FEATURE_ICONS: readonly LanceGlyphName[] = [
+  "d20",
+  "sliders",
+  "lock",
+  "star",
+  "history",
+  "dice",
+  "bag",
+  "sparkles",
+  "moon",
+  "eye",
+  "people",
+  "collection",
+];
 
 export function LancePage({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -160,7 +182,15 @@ export function LancePage({ locale }: { locale: Locale }) {
 
       <section className="container space-y-8 pb-16">
         <SectionHeading title={copy.featuresTitle} />
-        <FeatureGrid items={copy.features} columns={4} />
+        <FeatureGrid
+          items={copy.features.map((feature, index) => ({
+            ...feature,
+            icon: FEATURE_ICONS[index] && (
+              <LanceGlyph name={FEATURE_ICONS[index]} />
+            ),
+          }))}
+          columns={4}
+        />
       </section>
 
       <section className="container space-y-8 pb-8">
