@@ -17,6 +17,7 @@ const routes = [
   "/primz/privacy",
   "/primz/terms",
   "/lance/privacy",
+  "/lance/terms",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

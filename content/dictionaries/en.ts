@@ -671,6 +671,253 @@ const lancePrivacy: LegalDocument = {
   ],
 };
 
+const lanceTerms: LegalDocument = {
+  eyebrow: "Lancé",
+  title: "Terms of Use",
+  updated: "December 2, 2026",
+  lead: "The rules of the table: what Lancé offers, what you buy in it, and what each of us answers for.",
+  sections: [
+    {
+      id: "about",
+      heading: "About these Terms",
+      blocks: [
+        {
+          p: "These Terms of Use (“Terms”) govern your use of the mobile application **Lancé** (“the App”) on iOS and Android. Lancé is published by **Code and Sorcery**, a SASU registered in France (“we,” “us,” or “our”).",
+        },
+        {
+          p: "By installing or using the App, you accept these Terms. If you do not accept them, do not use the App. On the App Store, Apple’s standard licensed application end user agreement also applies, alongside these Terms.",
+        },
+      ],
+    },
+    {
+      id: "the-app",
+      heading: "What Lancé is",
+      blocks: [
+        {
+          p: "Lancé is a 3D dice roller for tabletop role-playing and board games. You compose a roll, throw the dice with a tap, a swipe or a shake, and keep your favorite rolls and a history. It needs no account and shows no advertising.",
+        },
+        {
+          p: "Lancé is made for playing. It is not designed for gambling, betting or any decision with money or other real stakes, and must not be used for them.",
+        },
+      ],
+    },
+    {
+      id: "results",
+      heading: "How results are drawn",
+      blocks: [
+        {
+          p: "In **Physical mode**, the dice roll in a physics simulation and the face on top gives the result. In **Harmonized mode**, results are drawn from bags of values that balance them over a series of rolls: they are then deliberately less streaky, and no longer independent from one roll to the next. You choose the mode in the App.",
+        },
+        {
+          p: "Dice and trays, whether included or bought, change how the game looks, **never the odds**. Neither we nor other players can steer a result.",
+        },
+      ],
+    },
+    {
+      id: "license",
+      heading: "Your licence to use the App",
+      blocks: [
+        {
+          p: "Subject to these Terms and to the rules of your app store, we grant you a **personal, non-exclusive, non-transferable and revocable** licence to use the App for your own play. Showing the App while you play, including in videos or live streams of your games, is part of that use.",
+        },
+        { p: "You may not, without our written permission:" },
+        {
+          ul: [
+            "copy, modify, decompile or reverse engineer the App, except where the law allows it;",
+            "extract its 3D models, textures, sounds or other assets, or use them outside the App;",
+            "sell, rent, sublicense or distribute the App or its content;",
+            "get around its purchase checks, or unlock paid content other than through the ways the App itself offers;",
+            "use the App for unlawful or fraudulent purposes.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "purchases",
+      heading: "Sets and purchases",
+      blocks: [
+        {
+          p: "Some dice and trays are included for everyone. Others are sold as **sets**: each set is a one-time purchase that stays yours. The price is the one your store shows in the App, taxes included where they apply.",
+        },
+        {
+          p: "Payment, receipts and the purchase proof are handled by **Google Play** or the **App Store**, under their own terms: we never see your card details. A purchase belongs to the store account that made it, and can be restored from the App with that account. Purchases made on Google Play and on the App Store are separate.",
+        },
+        {
+          p: "A purchase the store refunds or revokes is withdrawn from the App at its next check. Your statutory rights as a consumer, including any right of withdrawal or refund the law grants you, are not affected.",
+        },
+      ],
+    },
+    {
+      id: "subscription",
+      heading: "Subscription",
+      blocks: [
+        {
+          p: "The subscription lends you every set on sale for as long as it is active. It is paid in advance, at the price shown when you subscribe, and **renews automatically** at the end of each period unless you cancel it beforehand from your Google Play or Apple account. The App links to the store page where you manage it.",
+        },
+        {
+          p: "Cancelling takes effect at the end of the period already paid for. When the subscription ends, the sets it lent are withdrawn; the sets you bought or unlocked with a voucher stay. Periods already paid for are refunded only where the store’s policy or the law provides for it. A price change is announced by the store, under its rules, before it applies to you.",
+        },
+        {
+          p: "Uninstalling the App does **not** cancel the subscription: cancel it from your store account.",
+        },
+      ],
+    },
+    {
+      id: "vouchers",
+      heading: "Vouchers",
+      blocks: [
+        {
+          p: "The App may give you **vouchers**, for example to welcome you or as you buy sets, under the conditions it shows. A voucher unlocks the set of your choice, for good, once you confirm.",
+        },
+        {
+          p: "Vouchers are a gift: they are never sold, have **no monetary value**, and cannot be exchanged for money, transferred or used outside the App.",
+        },
+        {
+          p: "The sets you unlock with vouchers are recorded **on your device only**. If the App’s data are erased, for example when you uninstall it or change phones, those choices are lost and your vouchers are counted again from your purchases. If a purchase that earned a voucher is refunded, that voucher is withdrawn and, if it was used, so is the last set unlocked with one.",
+        },
+        {
+          p: "We may change how vouchers are earned in a future version. Sets already unlocked stay unlocked.",
+        },
+      ],
+    },
+    {
+      id: "play-together",
+      heading: "Play together",
+      blocks: [
+        {
+          p: "**Play together** links nearby phones over Bluetooth into a room, without the internet or a server. The players in your room see your nickname and your rolls.",
+        },
+        {
+          p: "Choose a nickname that offends no one and impersonates no one, and play fair. What players exchange goes straight from phone to phone: we neither see nor moderate it. A room’s code keeps neighbouring tables apart but does not encrypt what is exchanged, so do not share anything private there.",
+        },
+      ],
+    },
+    {
+      id: "safety",
+      heading: "Shaking safely",
+      blocks: [
+        {
+          p: "Shake to roll means moving your phone. Hold it firmly and mind the people and objects around you. The Roll button and the swipe throw the dice just as well, and shake to roll can be turned off in Settings. You remain responsible for how you handle your phone.",
+        },
+      ],
+    },
+    {
+      id: "your-data",
+      heading: "Your game on your device",
+      blocks: [
+        {
+          p: "Your rolls, favorites, history, settings and the bags of Harmonized mode stay on your device. Uninstalling the App or clearing its data deletes them for good, and we cannot bring them back. Purchases and the subscription can be restored from the store.",
+        },
+      ],
+    },
+    {
+      id: "reports",
+      heading: "Problem reports and messages",
+      blocks: [
+        {
+          p: "You can report a problem from Settings or write to us. Give what helps us understand it, but nothing sensitive: never card details, a token or a full purchase proof. When the App hits an error, it also sends us a technical report. What we receive and how long we keep it is described in the [Privacy Policy](/lance/privacy).",
+        },
+        {
+          p: "We may use the ideas and feedback you send us to improve the App, with no obligation or payment owed for them.",
+        },
+      ],
+    },
+    {
+      id: "ip",
+      heading: "Intellectual property",
+      blocks: [
+        {
+          p: "The App, its name and logo, its dice, trays, 3D models, textures, sounds, texts and code belong to Code and Sorcery or to its licensors, and are protected by intellectual property law. The open-source components the App uses, and their licences, are listed in the App under Licenses and credits.",
+        },
+        {
+          p: "Buying a set gives you the right to use it in the App, not ownership of its design.",
+        },
+      ],
+    },
+    {
+      id: "updates",
+      heading: "Updates and availability",
+      blocks: [
+        {
+          p: "We may update the App, change or withdraw features, and change which sets are on sale, for reasons of maintenance, security, compliance or improvement. A set we stop selling stays available to those who bought it. Some features, such as Play together, need compatible hardware or a recent version of the system.",
+        },
+      ],
+    },
+    {
+      id: "warranties",
+      heading: "Conformity and warranties",
+      blocks: [
+        {
+          p: "We work to keep the App stable, but cannot promise that it will be free of errors or always available.",
+        },
+        {
+          p: "As a consumer, you benefit from the **legal guarantee of conformity** that applies to digital content and services, and from the other protections the law grants you. Nothing in these Terms limits them.",
+        },
+      ],
+    },
+    {
+      id: "liability",
+      heading: "Liability",
+      blocks: [
+        {
+          p: "To the extent permitted by law, Code and Sorcery is not liable for indirect damage, for the loss of data you did not keep, for use of the App by someone else on your device, or for the outcome of a game or of any decision based on a result.",
+        },
+        {
+          p: "Where the law allows it, our total liability for any claim relating to the App is limited to the amount you paid for it in the twelve (12) months before the event giving rise to the claim. None of this limits liability for intentional misconduct or gross negligence, for personal injury, or any other liability the law does not allow to be limited.",
+        },
+      ],
+    },
+    {
+      id: "ending",
+      heading: "Ending your use",
+      blocks: [
+        {
+          p: "You can stop using the App at any time by uninstalling it; remember to cancel the subscription separately from your store account. The sections that by nature outlive your use (intellectual property, liability, governing law) still apply afterwards.",
+        },
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Changes to these Terms",
+      blocks: [
+        {
+          p: "We will update these Terms when the App or its offer changes. The “Last updated” date at the top shows the current version; for a significant change, we will also let you know in the App or in its release notes. A change does not take back purchases you have already made. Continuing to use the App after a change takes effect means you accept the updated Terms, to the extent permitted by law.",
+        },
+      ],
+    },
+    {
+      id: "law",
+      heading: "Governing law and disputes",
+      blocks: [
+        {
+          p: "These Terms are governed by **French law**, without depriving you of the mandatory consumer protections of the country where you live.",
+        },
+        {
+          p: "If you have a complaint, write to us first: most problems are settled that way. Failing an amicable solution, the competent courts are those designated by the rules on consumer jurisdiction.",
+        },
+      ],
+    },
+    {
+      id: "privacy",
+      heading: "Privacy",
+      blocks: [
+        {
+          p: "How the App handles information is described in its [Privacy Policy](/lance/privacy). Where these Terms and the Privacy Policy differ on personal data, the Privacy Policy prevails.",
+        },
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Contact",
+      blocks: [
+        {
+          p: "For questions about these Terms or about Lancé: Code and Sorcery, SASU registered in France, [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
+        },
+      ],
+    },
+  ],
+};
+
 const legalIndexGroups: LegalIndexGroup[] = [
       {
         slug: "primz",
@@ -698,6 +945,11 @@ const legalIndexGroups: LegalIndexGroup[] = [
             title: "Privacy Policy",
             body: "What stays on the phone, the one thing it sends us, and how to delete it.",
             path: "/lance/privacy",
+          },
+          {
+            title: "Terms of Use",
+            body: "Purchases, subscription and vouchers, Play together, liability and governing law.",
+            path: "/lance/terms",
           },
         ],
       },
@@ -973,7 +1225,7 @@ export const en = {
     lead: "A 3D dice roller for tabletop RPGs and board games. The dice really roll across a tray, from D4 to D100, and your rolls, favorites and history stay on your phone. No account, no ads.",
     statusTitle: "Not on the stores yet",
     statusBody:
-      "Lancé is getting ready for Google Play and the App Store. Its privacy policy is already published here, so the stores can point at a stable address from day one.",
+      "Lancé is getting ready for Google Play and the App Store. Its privacy policy and terms of use are already published here, so the stores can point at stable addresses from day one.",
     galleryTitle: "A look inside",
     galleryLabel: "Screens from Lancé",
     previous: "Previous screen",
@@ -1020,7 +1272,7 @@ export const en = {
     ],
     legalTitle: "Legal",
     legalBody:
-      "The privacy policy is published at a stable URL referenced from the app and the stores.",
+      "The privacy policy and the terms of use are published at stable URLs referenced from the app and the stores.",
   },
 
   legalIndex: {
@@ -1034,6 +1286,7 @@ export const en = {
     primzPrivacy,
     primzTerms,
     lancePrivacy,
+    lanceTerms,
   },
 
   notFound: {

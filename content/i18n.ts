@@ -6,7 +6,7 @@ export type Locale = (typeof locales)[number];
 /**
  * English lives at the root of the tree, French under /fr. Keeping English
  * unprefixed preserves the URLs of the app documents (/primz/privacy,
- * /primz/terms, /lance/privacy), which the app stores reference.
+ * /primz/terms, /lance/privacy, /lance/terms), which the app stores reference.
  */
 export const defaultLocale: Locale = "en";
 
@@ -19,6 +19,7 @@ export const LEGAL_DOCS = [
   { key: "primzPrivacy", path: "/primz/privacy" },
   { key: "primzTerms", path: "/primz/terms" },
   { key: "lancePrivacy", path: "/lance/privacy" },
+  { key: "lanceTerms", path: "/lance/terms" },
 ] as const;
 
 export const SITE_URL = "https://codeandsorcery.fr";

@@ -34,6 +34,7 @@ export function LancePage({ locale }: { locale: Locale }) {
 
   const documents = [
     { title: dict.legal.lancePrivacy.title, path: "/lance/privacy" },
+    { title: dict.legal.lanceTerms.title, path: "/lance/terms" },
   ];
   // The store's own visuals, in the reader's language and listing order.
   const screens = SCREENS.map((name, index) => ({

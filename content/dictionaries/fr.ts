@@ -678,6 +678,255 @@ const lancePrivacy: LegalDocument = {
   ],
 };
 
+const lanceTerms: LegalDocument = {
+  eyebrow: "Lancé",
+  title: "Conditions d’utilisation",
+  updated: "2 décembre 2026",
+  lead: "Les règles de la table : ce que Lancé propose, ce que vous y achetez, et ce dont chacun répond.",
+  translationNote:
+    "Version française de ce document. La [version anglaise](/lance/terms) est également disponible.",
+  sections: [
+    {
+      id: "about",
+      heading: "À propos des présentes Conditions",
+      blocks: [
+        {
+          p: "Les présentes conditions d’utilisation (« Conditions ») régissent votre utilisation de l’application mobile **Lancé** (« l’Application ») sur iOS et Android. Lancé est éditée par **Code and Sorcery**, SASU immatriculée en France (« nous »).",
+        },
+        {
+          p: "En installant ou en utilisant l’Application, vous acceptez les présentes Conditions. Si vous ne les acceptez pas, n’utilisez pas l’Application. Sur l’App Store, le contrat de licence standard d’Apple pour les applications s’applique également, aux côtés des présentes Conditions.",
+        },
+      ],
+    },
+    {
+      id: "the-app",
+      heading: "Ce qu’est Lancé",
+      blocks: [
+        {
+          p: "Lancé est un lanceur de dés en 3D pour les jeux de rôle et les jeux de société. Vous composez un lancer, jetez les dés d’une touche, d’un glissement ou d’une secousse, et gardez vos lancers favoris et un historique. Elle ne demande aucun compte et n’affiche aucune publicité.",
+        },
+        {
+          p: "Lancé est faite pour jouer. Elle n’est pas conçue pour les jeux d’argent, les paris ou toute décision comportant un enjeu d’argent ou un autre enjeu réel, et ne doit pas y servir.",
+        },
+      ],
+    },
+    {
+      id: "results",
+      heading: "Comment les résultats sont tirés",
+      blocks: [
+        {
+          p: "En **mode physique**, les dés roulent dans une simulation physique et la face du dessus donne le résultat. En **mode harmonisé**, les résultats sont tirés de sacs de valeurs qui les équilibrent sur une série de lancers : ils forment alors volontairement moins de séries, et ne sont plus indépendants d’un lancer à l’autre. Vous choisissez le mode dans l’Application.",
+        },
+        {
+          p: "Les dés et les plateaux, inclus ou achetés, changent l’apparence du jeu, **jamais les probabilités**. Ni nous ni les autres joueurs ne pouvons orienter un résultat.",
+        },
+      ],
+    },
+    {
+      id: "license",
+      heading: "Votre licence d’utilisation",
+      blocks: [
+        {
+          p: "Sous réserve des présentes Conditions et des règles de votre store, nous vous accordons une licence **personnelle, non exclusive, non transférable et révocable** d’utilisation de l’Application pour vos propres parties. Montrer l’Application pendant que vous jouez, y compris dans des vidéos ou des diffusions en direct de vos parties, fait partie de cet usage.",
+        },
+        { p: "Sauf autorisation écrite de notre part, vous ne pouvez pas :" },
+        {
+          ul: [
+            "copier, modifier, décompiler ou désassembler l’Application, hors des cas permis par la loi ;",
+            "extraire ses modèles 3D, textures, sons ou autres ressources, ni les utiliser hors de l’Application ;",
+            "vendre, louer, sous-licencier ou distribuer l’Application ou son contenu ;",
+            "contourner ses vérifications d’achat, ni débloquer du contenu payant autrement que par les moyens que l’Application propose elle-même ;",
+            "utiliser l’Application à des fins illicites ou frauduleuses.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "purchases",
+      heading: "Sets et achats",
+      blocks: [
+        {
+          p: "Certains dés et plateaux sont inclus pour tous. D’autres sont vendus en **sets** : chaque set est un achat unique qui vous reste acquis. Le prix est celui que votre store affiche dans l’Application, taxes comprises lorsqu’elles s’appliquent.",
+        },
+        {
+          p: "Le paiement, les reçus et la preuve d’achat sont gérés par **Google Play** ou l’**App Store**, selon leurs propres conditions : nous ne voyons jamais vos coordonnées bancaires. Un achat appartient au compte du store qui l’a effectué, et se restaure depuis l’Application avec ce compte. Les achats faits sur Google Play et sur l’App Store sont distincts.",
+        },
+        {
+          p: "Un achat remboursé ou révoqué par le store est retiré de l’Application à sa vérification suivante. Vos droits légaux de consommateur, y compris tout droit de rétractation ou de remboursement que la loi vous accorde, ne sont pas affectés.",
+        },
+      ],
+    },
+    {
+      id: "subscription",
+      heading: "Abonnement",
+      blocks: [
+        {
+          p: "L’abonnement vous prête tous les sets en vente tant qu’il est actif. Il est payé d’avance, au prix affiché lors de la souscription, et **se renouvelle automatiquement** à la fin de chaque période, sauf si vous le résiliez avant depuis votre compte Google Play ou Apple. L’Application mène à la page du store où vous le gérez.",
+        },
+        {
+          p: "La résiliation prend effet à la fin de la période déjà payée. Quand l’abonnement prend fin, les sets qu’il prêtait sont retirés ; les sets que vous avez achetés ou débloqués avec un bon restent. Les périodes déjà payées ne sont remboursées que lorsque la politique du store ou la loi le prévoit. Un changement de prix est annoncé par le store, selon ses règles, avant de s’appliquer à vous.",
+        },
+        {
+          p: "Désinstaller l’Application **ne résilie pas** l’abonnement : résiliez-le depuis votre compte du store.",
+        },
+      ],
+    },
+    {
+      id: "vouchers",
+      heading: "Bons",
+      blocks: [
+        {
+          p: "L’Application peut vous offrir des **bons**, par exemple pour vous accueillir ou au fil de vos achats de sets, aux conditions qu’elle indique. Un bon débloque le set de votre choix, pour toujours, après confirmation.",
+        },
+        {
+          p: "Les bons sont un cadeau : ils ne sont jamais vendus, n’ont **aucune valeur monétaire**, et ne peuvent être ni échangés contre de l’argent, ni transférés, ni utilisés hors de l’Application.",
+        },
+        {
+          p: "Les sets débloqués avec des bons sont enregistrés **sur votre appareil uniquement**. Si les données de l’Application sont effacées, par exemple quand vous la désinstallez ou changez de téléphone, ces choix sont perdus et vos bons sont recomptés à partir de vos achats. Si un achat qui vous a valu un bon est remboursé, ce bon est retiré et, s’il a servi, le dernier set débloqué avec un bon l’est aussi.",
+        },
+        {
+          p: "Nous pouvons changer la façon d’obtenir des bons dans une version future. Les sets déjà débloqués le restent.",
+        },
+      ],
+    },
+    {
+      id: "play-together",
+      heading: "Jouer ensemble",
+      blocks: [
+        {
+          p: "**Jouer ensemble** relie en Bluetooth les téléphones proches dans un salon, sans Internet ni serveur. Les joueurs de votre salon voient votre pseudo et vos lancers.",
+        },
+        {
+          p: "Choisissez un pseudo qui n’offense personne et n’usurpe l’identité de personne, et jouez loyalement. Ce que les joueurs échangent va directement d’un téléphone à l’autre : nous ne le voyons pas et ne le modérons pas. Le code d’un salon tient les tables voisines à l’écart, mais ne chiffre pas ce qui s’échange : n’y partagez rien de privé.",
+        },
+      ],
+    },
+    {
+      id: "safety",
+      heading: "Secouer sans risque",
+      blocks: [
+        {
+          p: "Lancer en secouant, c’est bouger votre téléphone. Tenez-le fermement et faites attention aux personnes et aux objets autour de vous. Le bouton Lancer et le glissement jettent les dés tout aussi bien, et le lancer par secousse se désactive dans Réglages. Vous restez responsable de la façon dont vous manipulez votre téléphone.",
+        },
+      ],
+    },
+    {
+      id: "your-data",
+      heading: "Votre partie sur votre appareil",
+      blocks: [
+        {
+          p: "Vos lancers, favoris, historique, réglages et les sacs du mode harmonisé restent sur votre appareil. Désinstaller l’Application ou effacer ses données les supprime définitivement, et nous ne pouvons pas les récupérer. Les achats et l’abonnement se restaurent depuis le store.",
+        },
+      ],
+    },
+    {
+      id: "reports",
+      heading: "Signalements et messages",
+      blocks: [
+        {
+          p: "Vous pouvez signaler un problème depuis Réglages ou nous écrire. Donnez ce qui nous aide à le comprendre, mais rien de sensible : jamais de coordonnées bancaires, de jeton ni de preuve d’achat complète. Quand l’Application rencontre une erreur, elle nous envoie aussi un rapport technique. Ce que nous recevons et combien de temps nous le gardons est décrit dans la [politique de confidentialité](/fr/lance/privacy).",
+        },
+        {
+          p: "Nous pouvons utiliser les idées et retours que vous nous envoyez pour améliorer l’Application, sans obligation ni rémunération à ce titre.",
+        },
+      ],
+    },
+    {
+      id: "ip",
+      heading: "Propriété intellectuelle",
+      blocks: [
+        {
+          p: "L’Application, son nom et son logo, ses dés, plateaux, modèles 3D, textures, sons, textes et code appartiennent à Code and Sorcery ou à ses concédants, et sont protégés par le droit de la propriété intellectuelle. Les composants open source qu’utilise l’Application, et leurs licences, sont listés dans l’Application, sous Licences et crédits.",
+        },
+        {
+          p: "Acheter un set vous donne le droit de l’utiliser dans l’Application, pas la propriété de son design.",
+        },
+      ],
+    },
+    {
+      id: "updates",
+      heading: "Mises à jour et disponibilité",
+      blocks: [
+        {
+          p: "Nous pouvons mettre à jour l’Application, modifier ou retirer des fonctionnalités, et changer les sets en vente, pour des raisons de maintenance, de sécurité, de conformité ou d’amélioration. Un set que nous cessons de vendre reste disponible pour ceux qui l’ont acheté. Certaines fonctionnalités, comme Jouer ensemble, demandent un matériel compatible ou une version récente du système.",
+        },
+      ],
+    },
+    {
+      id: "warranties",
+      heading: "Conformité et garanties",
+      blocks: [
+        {
+          p: "Nous veillons à la stabilité de l’Application, mais ne pouvons pas garantir qu’elle sera exempte d’erreurs ni toujours disponible.",
+        },
+        {
+          p: "En tant que consommateur, vous bénéficiez de la **garantie légale de conformité** applicable aux contenus et services numériques, ainsi que des autres protections que la loi vous accorde. Rien dans les présentes Conditions ne les limite.",
+        },
+      ],
+    },
+    {
+      id: "liability",
+      heading: "Responsabilité",
+      blocks: [
+        {
+          p: "Dans la limite permise par la loi, Code and Sorcery n’est pas responsable des dommages indirects, de la perte de données que vous n’avez pas conservées, de l’utilisation de l’Application par un tiers sur votre appareil, ni de l’issue d’une partie ou d’une décision fondée sur un résultat.",
+        },
+        {
+          p: "Lorsque la loi le permet, notre responsabilité totale pour toute réclamation liée à l’Application est limitée au montant que vous avez payé pour elle au cours des douze (12) mois précédant le fait générateur. Rien de ceci ne limite la responsabilité pour faute intentionnelle ou faute lourde, pour dommage corporel, ni aucune autre responsabilité que la loi interdit de limiter.",
+        },
+      ],
+    },
+    {
+      id: "ending",
+      heading: "Fin de l’utilisation",
+      blocks: [
+        {
+          p: "Vous pouvez cesser d’utiliser l’Application à tout moment en la désinstallant ; pensez à résilier l’abonnement à part, depuis votre compte du store. Les clauses qui, par nature, survivent à votre utilisation (propriété intellectuelle, responsabilité, droit applicable) continuent ensuite de s’appliquer.",
+        },
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Modifications des présentes Conditions",
+      blocks: [
+        {
+          p: "Nous mettrons à jour les présentes Conditions quand l’Application ou son offre évoluent. La date de dernière mise à jour, en tête de page, indique la version en vigueur ; pour un changement important, nous vous en informerons aussi dans l’Application ou dans ses notes de version. Un changement ne reprend pas les achats déjà effectués. Continuer à utiliser l’Application après l’entrée en vigueur d’un changement vaut acceptation des Conditions mises à jour, dans la limite permise par la loi.",
+        },
+      ],
+    },
+    {
+      id: "law",
+      heading: "Droit applicable et litiges",
+      blocks: [
+        {
+          p: "Les présentes Conditions sont régies par le **droit français**, sans vous priver des protections impératives du droit de la consommation du pays où vous résidez.",
+        },
+        {
+          p: "En cas de réclamation, écrivez-nous d’abord : la plupart des problèmes se règlent ainsi. À défaut de solution amiable, les tribunaux compétents sont ceux que désignent les règles de compétence en matière de consommation.",
+        },
+      ],
+    },
+    {
+      id: "privacy",
+      heading: "Confidentialité",
+      blocks: [
+        {
+          p: "La façon dont l’Application traite les informations est décrite dans sa [politique de confidentialité](/fr/lance/privacy). Si les présentes Conditions et la politique de confidentialité diffèrent sur les données personnelles, la politique de confidentialité prévaut.",
+        },
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Contact",
+      blocks: [
+        {
+          p: "Pour toute question sur les présentes Conditions ou sur Lancé : Code and Sorcery, SASU immatriculée en France, [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
+        },
+      ],
+    },
+  ],
+};
+
 const legalIndexGroups: LegalIndexGroup[] = [
       {
         slug: "primz",
@@ -705,6 +954,11 @@ const legalIndexGroups: LegalIndexGroup[] = [
             title: "Politique de confidentialité",
             body: "Ce qui reste sur le téléphone, la seule chose qu’il nous envoie, et comment la supprimer.",
             path: "/lance/privacy",
+          },
+          {
+            title: "Conditions d’utilisation",
+            body: "Achats, abonnement et bons, Jouer ensemble, responsabilité et droit applicable.",
+            path: "/lance/terms",
           },
         ],
       },
@@ -980,7 +1234,7 @@ export const fr: Dictionary = {
     lead: "Un lanceur de dés 3D pour le jeu de rôle et les jeux de plateau. Les dés roulent vraiment sur un plateau, du D4 au D100, et vos jets, vos favoris et votre historique restent sur votre téléphone. Sans compte, sans publicité.",
     statusTitle: "Pas encore sur les stores",
     statusBody:
-      "Lancé se prépare pour Google Play et l’App Store. Sa politique de confidentialité est déjà publiée ici, pour que les stores pointent vers une adresse stable dès le premier jour.",
+      "Lancé se prépare pour Google Play et l’App Store. Sa politique de confidentialité et ses conditions d’utilisation sont déjà publiées ici, pour que les stores pointent vers des adresses stables dès le premier jour.",
     galleryTitle: "Un aperçu",
     galleryLabel: "Écrans de Lancé",
     previous: "Écran précédent",
@@ -1027,7 +1281,7 @@ export const fr: Dictionary = {
     ],
     legalTitle: "Mentions légales",
     legalBody:
-      "La politique de confidentialité est publiée à une adresse stable, référencée par l’app et les stores.",
+      "La politique de confidentialité et les conditions d’utilisation sont publiées à des adresses stables, référencées par l’app et les stores.",
   },
 
   legalIndex: {
@@ -1041,6 +1295,7 @@ export const fr: Dictionary = {
     primzPrivacy,
     primzTerms,
     lancePrivacy,
+    lanceTerms,
   },
 
   notFound: {

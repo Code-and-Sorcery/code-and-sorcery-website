@@ -5,6 +5,7 @@ import { pageMetadata } from "@/content/i18n";
 const locale = "en" as const;
 const dict = getDictionary(locale);
 const doc = dict.legal.lancePrivacy;
+const sibling = dict.legal.lanceTerms;
 
 export const metadata = pageMetadata({
   title: `Lancé, ${doc.title}`,
@@ -20,8 +21,7 @@ export default function Page() {
       dict={dict}
       locale={locale}
       appSlug="lance"
-      // Lancé has no other document yet: the foot leads back to the index.
-      sibling={{ title: dict.legalIndex.title, path: "/legal" }}
+      sibling={{ title: sibling.title, path: "/lance/terms" }}
     />
   );
 }
