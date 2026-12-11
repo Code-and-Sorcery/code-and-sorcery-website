@@ -1,4 +1,5 @@
 import { SplashPage } from "@/components/pages/SplashPage";
+import { JsonLd, studioGraph } from "@/components/site/JsonLd";
 import { getDictionary } from "@/content/dictionaries";
 import { pageMetadata } from "@/content/i18n";
 import { splashCopy } from "@/content/labels";
@@ -15,5 +16,10 @@ export const metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <SplashPage locale={locale} copy={splashCopy(dict)} />;
+  return (
+    <>
+      <JsonLd data={studioGraph()} />
+      <SplashPage locale={locale} copy={splashCopy(dict)} />
+    </>
+  );
 }

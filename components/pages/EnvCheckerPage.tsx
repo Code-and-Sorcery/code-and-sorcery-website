@@ -4,6 +4,7 @@ import { TerminalIcon } from "@/components/Icons";
 import { AppIcon } from "@/components/site/AppIcon";
 import { CopyCommand } from "@/components/site/CopyCommand";
 import { FeatureGrid } from "@/components/site/FeatureGrid";
+import { JsonLd, ORGANIZATION_REF } from "@/components/site/JsonLd";
 import { LinkButton } from "@/components/site/LinkButton";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
@@ -14,7 +15,7 @@ import { SpellCard } from "@/components/site/SpellCard";
 import { StatusPill } from "@/components/site/StatusPill";
 import { getApp, MARKETPLACE_ID } from "@/content/apps";
 import { getDictionary } from "@/content/dictionaries";
-import { localizePath, type Locale } from "@/content/i18n";
+import { localizePath, SITE_URL, type Locale } from "@/content/i18n";
 
 const INSTALL_COMMAND = `code --install-extension ${MARKETPLACE_ID}`;
 
@@ -23,8 +24,32 @@ export function EnvCheckerPage({ locale }: { locale: Locale }) {
   const copy = dict.envChecker;
   const app = getApp("env-checker");
 
+  const listing = app.links.find((link) => link.primary)?.href;
+
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          name: app.name,
+          description: copy.lead,
+          url: `${SITE_URL}${localizePath("/apps/env-checker", locale)}`,
+          image: `${SITE_URL}${app.icon}`,
+          applicationCategory: "DeveloperApplication",
+          applicationSubCategory: "Visual Studio Code extension",
+          operatingSystem: "Windows, macOS, Linux",
+          inLanguage: locale,
+          ...(listing ? { downloadUrl: listing, installUrl: listing } : {}),
+          ...(app.license
+            ? { license: `https://opensource.org/licenses/${app.license}` }
+            : {}),
+          isAccessibleForFree: true,
+          offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" },
+          publisher: ORGANIZATION_REF,
+          sameAs: app.links.map((link) => link.href),
+        }}
+      />
       <PageHero
         eyebrow={copy.eyebrow}
         title="Env Checker"
