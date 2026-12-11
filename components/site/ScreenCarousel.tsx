@@ -180,7 +180,10 @@ export function ScreenCarousel({
                 sizes="(max-width: 640px) 62vw, (max-width: 1024px) 33vw, 25vw"
                 draggable={false}
                 className="h-auto w-full rounded-md"
-                {...(index < 2 ? { priority: true } : { loading: "lazy" as const })}
+                /* Lazy, all of them: the row sits below the fold on every
+                   screen, and preloading its first slides only queued them
+                   in the head against what the reader actually sees. */
+                loading="lazy"
               />
             </figure>
           </li>
