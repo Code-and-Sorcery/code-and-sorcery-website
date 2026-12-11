@@ -3,6 +3,7 @@ import type { Locale } from "@/content/i18n";
 import { headerLabels } from "@/content/labels";
 
 import { ArcaneBackdrop } from "./ArcaneBackdrop";
+import { NewTabNote } from "./NewTab";
 import { ScrollReset } from "./ScrollReset";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
@@ -26,6 +27,7 @@ export function PageShell({
     >
       <ArcaneBackdrop />
       <ScrollReset />
+      <NewTabNote label={dict.common.external} />
 
       <a
         href="#content"

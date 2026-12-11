@@ -2,6 +2,8 @@
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/Icons";
 import { cn } from "@/lib/utils";
 
+import { newTab } from "./NewTab";
+
 import { TransitionLink } from "./ViewTransitions";
 
 const variants = {
@@ -53,8 +55,7 @@ export function LinkButton({
     return (
       <a
         href={href}
-        target="_blank"
-        rel="noreferrer noopener"
+        {...newTab}
         className={classes}
       >
         {label}

@@ -2,6 +2,7 @@
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/Icons";
 import { AppIcon } from "@/components/site/AppIcon";
 import { Logo } from "@/components/site/Logo";
+import { newTab } from "@/components/site/NewTab";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { stagger } from "@/components/site/stagger";
@@ -106,8 +107,7 @@ export function LegalIndexPage({ locale }: { locale: Locale }) {
                         ) : entry.href ? (
                           <a
                             href={entry.href}
-                            target="_blank"
-                            rel="noreferrer noopener"
+                            {...newTab}
                             className={CARD}
                           >
                             {body}

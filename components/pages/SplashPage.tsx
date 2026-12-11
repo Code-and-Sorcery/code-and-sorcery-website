@@ -8,6 +8,7 @@ import CircularText from "@/components/CircularText";
 import GlareHover from "@/components/GlareHover";
 import LightPillar from "@/components/LightPillar";
 import { LinkButton } from "@/components/site/LinkButton";
+import { NewTabNote } from "@/components/site/NewTab";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { CONTACT_EMAIL, localizePath, type Locale } from "@/content/i18n";
 import type { SplashCopy } from "@/content/labels";
@@ -52,6 +53,7 @@ export function SplashPage({
       />
 
       <SiteHeader labels={copy.header} locale={locale} floating />
+      <NewTabNote label={copy.newTab} />
 
       <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-8 px-6 pb-24 pt-24 sm:gap-10">
         {/* Faded in by CSS rather than by the image's load event: the asset is

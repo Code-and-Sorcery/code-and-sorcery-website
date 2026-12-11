@@ -2,6 +2,8 @@ import { GitHubIcon, LinkedInIcon, ResumeIcon } from "@/components/Icons";
 import { SOCIALS } from "@/content/i18n";
 import { cn } from "@/lib/utils";
 
+import { newTab } from "./NewTab";
+
 export function SocialLinks({
   resumeLabel,
   className,
@@ -27,8 +29,7 @@ export function SocialLinks({
         <li key={key}>
           <a
             href={href}
-            target="_blank"
-            rel="noreferrer noopener"
+            {...newTab}
             title={label}
             aria-label={label}
             className="grid h-9 w-9 place-items-center rounded-full border border-edge bg-panel text-fg-dim backdrop-blur-sm transition-colors hover:border-edge-strong hover:text-interactive"

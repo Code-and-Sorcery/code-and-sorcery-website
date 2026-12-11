@@ -12,6 +12,7 @@ import {
 import { resumeLabel } from "@/content/labels";
 
 import { Logo } from "./Logo";
+import { newTab } from "./NewTab";
 import { TransitionLink } from "./ViewTransitions";
 
 export function SiteFooter({
@@ -109,8 +110,7 @@ export function SiteFooter({
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    target="_blank"
-                    rel="noreferrer noopener"
+                    {...newTab}
                     className="text-sm text-fg-faint transition-colors hover:text-interactive"
                   >
                     {link.label}

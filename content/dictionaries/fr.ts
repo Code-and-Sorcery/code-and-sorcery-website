@@ -1050,7 +1050,7 @@ export const fr: Dictionary = {
     status: "Statut",
     platform: "Plateforme",
     stack: "Stack",
-    external: "nouvel onglet",
+    external: "s’ouvre dans un nouvel onglet",
   },
 
   status: {

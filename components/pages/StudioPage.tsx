@@ -8,6 +8,7 @@ import {
 import { FeatureGrid } from "@/components/site/FeatureGrid";
 import { LinkButton } from "@/components/site/LinkButton";
 import { Logo } from "@/components/site/Logo";
+import { newTab } from "@/components/site/NewTab";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionHeading } from "@/components/site/SectionHeading";
@@ -117,8 +118,7 @@ export function StudioPage({ locale }: { locale: Locale }) {
                 <SpellCard className="link-card group">
                   <a
                     href={SOCIALS[item.key as keyof typeof SOCIALS]}
-                    target="_blank"
-                    rel="noreferrer noopener"
+                    {...newTab}
                     className="flex items-center gap-4 p-5"
                   >
                     {Icon ? (

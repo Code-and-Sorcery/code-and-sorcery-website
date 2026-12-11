@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+import { newTab } from "./NewTab";
 import { TransitionLink } from "./ViewTransitions";
 
 const TOKEN = /\*\*([^*]+)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)/g;
@@ -32,7 +33,7 @@ export function RichText({ text }: { text: string }): ReactNode {
             key={key++}
             href={href}
             {...(href.startsWith("http")
-              ? { target: "_blank", rel: "noreferrer noopener" }
+              ? newTab
               : {})}
           >
             {label}
