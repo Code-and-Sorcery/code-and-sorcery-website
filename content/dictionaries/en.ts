@@ -1115,7 +1115,7 @@ export const en = {
       lance: {
         tagline: "All your dice, in your pocket.",
         summary:
-          "A dice tray with real physics: D4 to D100 thrown with a tap, a swipe or a shake, rolls composed with a bonus, advantage and held dice, favourites and history kept on the phone, and a room to play together on nearby phones. No account, no ads.",
+          "A dice tray with real physics: D4 to D100 thrown with a tap, a swipe or a shake, rolls composed with a bonus, advantage and held dice, favorites and history kept on the phone, and a room to play together on nearby phones. No account, no ads.",
       },
     },
     forgeTitle: "Still on the anvil",

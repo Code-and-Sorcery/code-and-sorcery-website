@@ -2,30 +2,21 @@ import type { ReactNode } from "react";
 
 import { TransitionLink } from "./ViewTransitions";
 
-/**
- * French typography: no colon, semicolon, question or exclamation mark left
- * hanging at the start of a line, and guillemets kept against their content.
- * Harmless for English, which never puts a space before those marks.
- */
-function tightenPunctuation(text: string): string {
-  return text.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
-}
-
 const TOKEN = /\*\*([^*]+)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)/g;
 
 /**
  * Renders the minimal markup used in the content dictionaries: bold, backtick
- * code spans, and links. Anything else is plain text.
+ * code spans, and links. Anything else is plain text. The French spacing is
+ * already in the strings — see getDictionary.
  */
 export function RichText({ text }: { text: string }): ReactNode {
-  const source = tightenPunctuation(text);
   const nodes: ReactNode[] = [];
   let cursor = 0;
   let key = 0;
 
-  for (const match of source.matchAll(TOKEN)) {
+  for (const match of text.matchAll(TOKEN)) {
     const at = match.index ?? 0;
-    if (at > cursor) nodes.push(source.slice(cursor, at));
+    if (at > cursor) nodes.push(text.slice(cursor, at));
 
     const [raw, bold, code, label, href] = match;
 
@@ -57,6 +48,6 @@ export function RichText({ text }: { text: string }): ReactNode {
     cursor = at + raw.length;
   }
 
-  if (cursor < source.length) nodes.push(source.slice(cursor));
+  if (cursor < text.length) nodes.push(text.slice(cursor));
   return nodes;
 }

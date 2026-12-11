@@ -1293,7 +1293,7 @@ export const fr: Dictionary = {
         body: "Sans compte, sans publicité, sans besoin de réseau. Jets, favoris et historique restent sur l’appareil, et Jouer ensemble passe d’un téléphone à l’autre. Seuls les rapports d’erreur, et les problèmes que vous choisissez de signaler, nous parviennent.",
       },
     ],
-    featuresTitle: "Dans l’app",
+    featuresTitle: "Dans l’application",
     features: [
       { title: "Du D4 au D100", body: "Sept types de dés, à combiner dans un lancer." },
       { title: "Bonus & avantage", body: "Modificateurs, avantage et désavantage." },
@@ -1310,7 +1310,7 @@ export const fr: Dictionary = {
     ],
     legalTitle: "Mentions légales",
     legalBody:
-      "La politique de confidentialité et les conditions d’utilisation sont publiées à des adresses stables, référencées par l’app et les stores.",
+      "La politique de confidentialité et les conditions d’utilisation sont publiées à des adresses stables, référencées depuis l’application et les stores.",
   },
 
   legalIndex: {
