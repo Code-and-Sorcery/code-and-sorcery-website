@@ -1020,7 +1020,6 @@ const legalIndexGroups: LegalIndexGroup[] = [
     ];
 
 export const fr: Dictionary = {
-  htmlLang: "fr",
   localeName: "Français",
   switchLanguage: "Lire cette page en anglais",
 
@@ -1032,7 +1031,6 @@ export const fr: Dictionary = {
     skipToContent: "Aller au contenu",
     menu: "Menu",
     theme: "Changer de thème",
-    close: "Fermer",
   },
 
   common: {
@@ -1041,9 +1039,7 @@ export const fr: Dictionary = {
     copy: "Copier",
     copied: "Copié",
     copyAria: "Copier dans le presse-papiers",
-    open: "Ouvrir",
     readMore: "En savoir plus",
-    contact: "Contact",
     backHome: "Retour à l’entrée",
     backToApps: "Retour aux applications",
     license: "Licence",

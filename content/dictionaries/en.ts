@@ -1011,7 +1011,6 @@ const legalIndexGroups: LegalIndexGroup[] = [
     ];
 
 export const en = {
-  htmlLang: "en",
   localeName: "English",
   switchLanguage: "Read this page in French",
 
@@ -1023,7 +1022,6 @@ export const en = {
     skipToContent: "Skip to content",
     menu: "Menu",
     theme: "Switch theme",
-    close: "Close",
   },
 
   common: {
@@ -1032,9 +1030,7 @@ export const en = {
     copy: "Copy",
     copied: "Copied",
     copyAria: "Copy to clipboard",
-    open: "Open",
     readMore: "Read more",
-    contact: "Contact",
     backHome: "Back to the entrance",
     backToApps: "Back to apps",
     license: "Licence",
