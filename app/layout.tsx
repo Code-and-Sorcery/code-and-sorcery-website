@@ -89,8 +89,12 @@ const restoreTheme = `(function(){
     theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
   }
   document.documentElement.dataset.theme = theme;
-  /* The one root layout cannot know the route's language: see DocumentLang. */
-  if (/^\/fr(\/|$)/.test(location.pathname)) { document.documentElement.lang = "fr"; }
+  /* The one root layout cannot know the route's language: see DocumentLang.
+     The slashes are escaped twice over: this script is a template literal, and
+     a single backslash would be eaten there, leaving the browser a regular
+     expression that ends at /^/ — a syntax error, which threw the whole
+     script out before it could colour the browser's own chrome below. */
+  if (/^\\/fr(\\/|$)/.test(location.pathname)) { document.documentElement.lang = "fr"; }
   var meta = document.querySelector('meta[name="theme-color"]');
   if (meta) { meta.setAttribute("content", theme === "light" ? "#ffffff" : "#070e18"); }
 })();`;
