@@ -71,7 +71,10 @@ export function LegalDoc({
               <section
                 key={section.id}
                 id={section.id}
-                className="scroll-mt-28 space-y-4"
+                /* Focusable from script only, so the contents can hand the
+                   keyboard over along with the scroll — see LegalToc. */
+                tabIndex={-1}
+                className="scroll-mt-28 space-y-4 focus:outline-none"
               >
                 <h2 className="flex gap-3 text-lg font-semibold text-fg">
                   <span className="mt-0.5 font-mono text-xs tabular-nums text-interactive">
