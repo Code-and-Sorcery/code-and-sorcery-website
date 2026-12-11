@@ -53,6 +53,8 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-geist-sans)", "system-ui", "sans-serif"],
         mono: ["var(--font-geist-mono)", "ui-monospace", "monospace"],
+        /* The studio's name only — the dice app's logotype face. */
+        wordmark: ["var(--font-manrope)", "var(--font-geist-sans)", "sans-serif"],
       },
       letterSpacing: {
         display: "-0.035em",

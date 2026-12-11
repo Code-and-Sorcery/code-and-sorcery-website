@@ -28,6 +28,19 @@ const geistMono = localFont({
 });
 
 /**
+ * The wordmark's face, shared with the dice app (Lancé), which signs itself in
+ * Manrope semibold: the studio's name reads the same in both. Google Fonts'
+ * latin-subset woff2 cut of the variable font (OFL, licence alongside) —
+ * 24 kB covering every weight, of which only 600 is drawn.
+ */
+const manrope = localFont({
+  src: "./fonts/Manrope-latin.woff2",
+  variable: "--font-manrope",
+  weight: "200 800",
+  display: "swap",
+});
+
+/**
  * Runes for the splash mark (see CircularText). Geist has no Runic coverage and
  * the OS fallback for the block is absent on a bare Linux box, so ship it.
  * Not preloaded and pinned to the block: nothing fetches these 3.5 kB until a
@@ -90,7 +103,7 @@ export default function RootLayout({
        markup React hydrates against always differs from the live element. */
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${notoRunic.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} ${notoRunic.variable} antialiased`}
       >
         <script dangerouslySetInnerHTML={{ __html: restoreTheme }} />
         <DocumentLang />

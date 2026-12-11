@@ -69,8 +69,10 @@ export function SiteHeader({
           >
             <Logo className="h-7 w-7 opacity-90 transition-opacity group-hover:opacity-100" />
             {/* Held back to md: at sm the socials arrive and the wordmark would
-                wrap onto two lines, stretching the header. */}
-            <span className="hidden whitespace-nowrap text-sm font-semibold tracking-tight md:inline">
+                wrap onto two lines, stretching the header. Set like the
+                studio's signature in the dice app (Lancé): Manrope semibold,
+                in capitals spaced by 0.16em, beside the round mark. */}
+            <span className="hidden whitespace-nowrap font-wordmark text-xs font-semibold uppercase tracking-[0.16em] md:inline">
               Code and Sorcery
             </span>
           </TransitionLink>

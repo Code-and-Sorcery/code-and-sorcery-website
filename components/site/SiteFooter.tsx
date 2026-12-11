@@ -71,7 +71,10 @@ export function SiteFooter({
               className="inline-flex items-center gap-2.5"
             >
               <Logo className="h-7 w-7" />
-              <span className="text-sm font-semibold">Code and Sorcery</span>
+              {/* The header's signature, to the letter — see SiteHeader. */}
+              <span className="font-wordmark text-xs font-semibold uppercase tracking-[0.16em]">
+                Code and Sorcery
+              </span>
             </TransitionLink>
             <p className="max-w-xs text-sm leading-relaxed text-fg-faint">
               {dict.footer.tagline}
