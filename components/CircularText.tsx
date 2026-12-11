@@ -201,8 +201,11 @@ export default function CircularText({
   const shown = glyphs ?? letters;
 
   return (
+    /* Decoration: spelled out one span per letter — runes, on hover — it
+       would be read a glyph at a time. The logo inside carries the name. */
     <div
       ref={ring}
+      aria-hidden="true"
       className={`circular-text ${className}`}
       style={{ width: size, height: size, scale: bonkers ? "0.8" : undefined }}
       onMouseEnter={handleHoverStart}

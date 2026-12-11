@@ -82,8 +82,10 @@ export function SplashPage({
               The ring is pulled in to the disc (66.67 x 0.93769) and the image
               scaled back out by the reciprocal, which leaves the logo at the
               size it always rendered — the overflowing margin is transparent
-              and clipped by the circle anyway. */}
-          <div className="absolute inset-0 flex items-center justify-center">
+              and clipped by the circle anyway.
+              The page's heading: the mark is the studio's name, and its alt
+              text is what the heading reads. */}
+          <h1 className="absolute inset-0 flex items-center justify-center">
             <GlareHover
               width="62.513%"
               height="62.513%"
@@ -104,7 +106,7 @@ export function SplashPage({
                 style={{ objectFit: "contain", transform: "scale(1.06645)" }}
               />
             </GlareHover>
-          </div>
+          </h1>
         </div>
 
         {/* The shader runs bright in places, so the copy carries its own shadow. */}
