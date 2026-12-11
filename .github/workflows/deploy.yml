@@ -29,6 +29,9 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      # The build type-checks on its own; lint would otherwise never run here.
+      - run: pnpm lint
+
       - run: pnpm build
 
       - run: touch out/.nojekyll

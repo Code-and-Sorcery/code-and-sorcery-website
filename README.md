@@ -25,6 +25,9 @@ components/site/        the design system: shell, cards, legal doc, primitives
 content/i18n.ts         locales, path helpers, metadata builder
 content/apps.ts         locale-independent facts about each app
 content/dictionaries/   all user-facing copy, English and French
+lib/ogImage.tsx         the link-preview card, drawn at build time by app/og.png
+                        and app/fr/og.png
+scripts/                post-build steps run by `pnpm build`
 ```
 
 ## Languages
@@ -40,7 +43,9 @@ legal documents are stored as sections of blocks with a tiny inline markup
 (`**bold**`, `` `code` ``, `[label](href)`) rendered by `components/site/RichText`
 — which also lets the table of contents and the section numbering come out of
 the same data in both languages. Section `id`s are shared across locales, so a
-deep link survives a language switch.
+deep link survives a language switch. French spacing (a non-breaking space
+before `: ; ? !` and inside guillemets) is applied to the whole French
+dictionary when it is loaded, so the copy is written with ordinary spaces.
 
 Both languages share the one root layout, which renders `<html lang="en">`.
 `pnpm build` runs `scripts/localize-html-lang.mjs` afterwards to set
