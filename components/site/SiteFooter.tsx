@@ -9,6 +9,7 @@ import {
   SOCIALS,
   type Locale,
 } from "@/content/i18n";
+import { resumeLabel } from "@/content/labels";
 
 import { Logo } from "./Logo";
 import { TransitionLink } from "./ViewTransitions";
@@ -56,7 +57,7 @@ export function SiteFooter({
     { label: "GitHub", href: SOCIALS.github },
     { label: "Code and Sorcery", href: SOCIALS.org },
     { label: "LinkedIn", href: SOCIALS.linkedin },
-    { label: dict.studio.elsewhere[2].label, href: SOCIALS.resume },
+    { label: resumeLabel(dict), href: SOCIALS.resume },
   ];
 
   return (

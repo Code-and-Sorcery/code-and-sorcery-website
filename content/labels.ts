@@ -11,6 +11,13 @@ import type { Dictionary } from "./dictionaries";
  * rather than something it can call.
  */
 
+/** "Résumé" or "CV": the name of the resume link, wherever it appears. */
+export function resumeLabel(dict: Dictionary): string {
+  const entry = dict.studio.elsewhere.find((link) => link.key === "resume");
+  if (!entry) throw new Error("The dictionary lists no resume link");
+  return entry.label;
+}
+
 export type HeaderLabels = {
   apps: string;
   studio: string;
@@ -19,6 +26,7 @@ export type HeaderLabels = {
   theme: string;
   language: string;
   switchLanguage: string;
+  resume: string;
 };
 
 export function headerLabels(dict: Dictionary): HeaderLabels {
@@ -30,6 +38,7 @@ export function headerLabels(dict: Dictionary): HeaderLabels {
     theme: dict.nav.theme,
     language: dict.localeName,
     switchLanguage: dict.switchLanguage,
+    resume: resumeLabel(dict),
   };
 }
 
