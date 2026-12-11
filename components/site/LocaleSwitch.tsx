@@ -53,9 +53,11 @@ export function LocaleSwitch({
       aria-label={`${code} · ${ariaLabel}`}
       title={language}
       data-key="L"
-      className="kbd-hint inline-flex h-9 items-center gap-2 rounded-full border border-edge bg-panel pl-3.5 pr-3.5 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-dim backdrop-blur-sm transition-colors hover:border-edge-strong hover:text-interactive md:pr-2.5"
+      className="kbd-hint inline-flex h-9 items-center gap-2 rounded-full border border-edge bg-panel px-3 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-dim backdrop-blur-sm transition-colors hover:border-edge-strong hover:text-interactive sm:px-3.5 md:pr-2.5"
     >
-      <LanguagesIcon className="h-3.5 w-3.5" />
+      {/* Dropped on phones, where the header has no width to spare and the
+          code alone already reads as the language. */}
+      <LanguagesIcon className="hidden h-3.5 w-3.5 sm:block" />
       {code}
     </TransitionLink>
   );

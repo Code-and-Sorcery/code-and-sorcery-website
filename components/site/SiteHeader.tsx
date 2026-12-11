@@ -76,14 +76,17 @@ export function SiteHeader({
           </TransitionLink>
 
           <nav aria-label={labels.menu} className="min-w-0">
-            <ul className="flex items-center gap-0.5 sm:gap-1">
+            {/* On the narrowest phones the row may still not fit beside the
+                controls: it scrolls rather than slide under them. Padded so
+                the focus ring is not clipped by the scroll box. */}
+            <ul className="-mx-1.5 -my-1.5 flex items-center gap-0.5 overflow-x-auto px-1.5 py-1.5 [scrollbar-width:none] sm:gap-1 [&::-webkit-scrollbar]:hidden">
               {nav.map((item) => (
                 <li key={item.href}>
                   <TransitionLink
                     href={item.href}
                     aria-current={item.active ? "page" : undefined}
                     className={cn(
-                      "inline-block whitespace-nowrap rounded-full px-2.5 py-1.5 text-[13px] transition-colors sm:px-3 sm:text-sm",
+                      "inline-block whitespace-nowrap rounded-full px-2 py-1.5 text-[13px] transition-colors sm:px-3 sm:text-sm",
                       item.active
                         ? "bg-active-panel text-interactive"
                         : "text-fg-dim hover:text-interactive",
