@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 
+import { DocumentLang } from "@/components/site/DocumentLang";
 import { ViewTransitions } from "@/components/site/ViewTransitions";
 import { SITE_URL } from "@/content/i18n";
 
@@ -62,7 +63,8 @@ export const viewport: Viewport = {
 };
 
 /**
- * Restores the reader's theme before anything paints — see ThemeToggle for the
+ * Restores the reader's theme, and names the page's language, before anything
+ * paints — see ThemeToggle for the
  * writing half. Inlined at the top of <body> and deliberately synchronous: the
  * document has not been painted yet at that point, so setting the attribute
  * here is what keeps a light-theme reader from seeing a black frame first.
@@ -74,6 +76,8 @@ const restoreTheme = `(function(){
     theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
   }
   document.documentElement.dataset.theme = theme;
+  /* The one root layout cannot know the route's language: see DocumentLang. */
+  if (/^\/fr(\/|$)/.test(location.pathname)) { document.documentElement.lang = "fr"; }
   var meta = document.querySelector('meta[name="theme-color"]');
   if (meta) { meta.setAttribute("content", theme === "light" ? "#ffffff" : "#070e18"); }
 })();`;
@@ -89,6 +93,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} ${notoRunic.variable} antialiased`}
       >
         <script dangerouslySetInnerHTML={{ __html: restoreTheme }} />
+        <DocumentLang />
         <ViewTransitions>{children}</ViewTransitions>
       </body>
     </html>

@@ -19,7 +19,9 @@ export function PageShell({
 }) {
   return (
     <div
-      lang={locale === "en" ? undefined : locale}
+      /* Stated even for English: GitHub Pages serves the English 404 under
+         French paths too, where <html> says fr. */
+      lang={locale}
       className="grain relative flex min-h-svh flex-col"
     >
       <ArcaneBackdrop />

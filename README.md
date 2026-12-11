@@ -42,6 +42,11 @@ legal documents are stored as sections of blocks with a tiny inline markup
 the same data in both languages. Section `id`s are shared across locales, so a
 deep link survives a language switch.
 
+Both languages share the one root layout, which renders `<html lang="en">`.
+`pnpm build` runs `scripts/localize-html-lang.mjs` afterwards to set
+`lang="fr"` on the exported French pages, and `components/site/DocumentLang`
+keeps the attribute in step across client-side navigation.
+
 ## Adding an app
 
 1. Add an entry to `content/apps.ts` (slug, status, version, links, accent, icon).

@@ -31,7 +31,7 @@ export function SplashPage({
 
   return (
     <div
-      lang={locale === "en" ? undefined : locale}
+      lang={locale}
       className="splash-page theme-dark grain relative h-[100svh] w-full overflow-hidden bg-ink"
     >
       {/* Blue up, orange down: the ramp runs along the pillar, so the diagonal

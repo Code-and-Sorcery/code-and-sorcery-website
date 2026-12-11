@@ -39,6 +39,11 @@ export function localizePath(path: string, locale: Locale): string {
   return `/fr${clean}`;
 }
 
+/** Which language a path is in, by its prefix. */
+export function localeOfPath(pathname: string): Locale {
+  return pathname === "/fr" || pathname.startsWith("/fr/") ? "fr" : "en";
+}
+
 /** The same page in the other language — powers the locale switch. */
 export function otherLocale(locale: Locale): Locale {
   return locale === "en" ? "fr" : "en";
@@ -53,7 +58,7 @@ export function swapLocaleInPath(pathname: string): {
   target: Locale;
 } {
   const path = pathname.replace(/\/+$/, "") || "/";
-  if (path === "/fr" || path.startsWith("/fr/")) {
+  if (localeOfPath(path) === "fr") {
     return { href: path.slice(3) || "/", target: "en" };
   }
   return { href: `/fr${path === "/" ? "" : path}`, target: "fr" };
