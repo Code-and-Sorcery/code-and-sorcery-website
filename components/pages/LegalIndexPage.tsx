@@ -1,7 +1,6 @@
 
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/Icons";
 import { AppIcon } from "@/components/site/AppIcon";
-import { Logo } from "@/components/site/Logo";
 import { newTab } from "@/components/site/NewTab";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
@@ -64,7 +63,8 @@ export function LegalIndexPage({ locale }: { locale: Locale }) {
 
       <section className="container space-y-14 pb-16">
         {copy.groups.map((group) => {
-          // No slug means the publisher itself, which wears the studio mark.
+          // Every group names an app in the catalogue, and heads itself with
+          // that app's icon.
           const app = apps.find((entry) => entry.slug === group.slug);
 
           return (
@@ -73,9 +73,7 @@ export function LegalIndexPage({ locale }: { locale: Locale }) {
                 <div className="flex items-center gap-3">
                   {app ? (
                     <AppIcon app={app} className="h-9 w-9 rounded-lg" compact />
-                  ) : (
-                    <Logo className="h-9 w-9" />
-                  )}
+                  ) : null}
                   <h2 className="text-2xl font-semibold">{group.name}</h2>
                 </div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-faint">

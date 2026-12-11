@@ -40,11 +40,10 @@ export type LegalIndexEntry = {
   href?: string;
 };
 
-/** One app — or the publisher — in the legal index. */
+/** One app in the legal index. */
 export type LegalIndexGroup = {
-  /** Catalogue slug, so the group can head itself with the app's icon.
-   *  Omitted for the publisher, which uses the studio mark. */
-  slug?: string;
+  /** Catalogue slug, so the group heads itself with the app's icon. */
+  slug: string;
   name: string;
   note: string;
   entries: LegalIndexEntry[];

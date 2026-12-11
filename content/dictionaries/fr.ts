@@ -1007,16 +1007,6 @@ const legalIndexGroups: LegalIndexGroup[] = [
           },
         ],
       },
-      {
-        name: "Code and Sorcery",
-        note: "SASU · France",
-        entries: [
-          {
-            title: "Éditeur",
-            body: "Code and Sorcery, SASU immatriculée en France, édite les applications listées ci-dessus. Demandes écrites et notifications légales : [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
-          },
-        ],
-      },
     ];
 
 export const fr: Dictionary = {

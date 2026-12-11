@@ -49,7 +49,6 @@ export type SplashCopy = {
   subtitle: string;
   enter: string;
   contact: string;
-  rights: string;
   newTab: string;
 };
 
@@ -60,7 +59,6 @@ export function splashCopy(dict: Dictionary): SplashCopy {
     subtitle: dict.splash.subtitle,
     enter: dict.splash.enter,
     contact: dict.splash.contact,
-    rights: dict.footer.rights,
     newTab: dict.common.external,
   };
 }

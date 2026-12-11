@@ -998,16 +998,6 @@ const legalIndexGroups: LegalIndexGroup[] = [
           },
         ],
       },
-      {
-        name: "Code and Sorcery",
-        note: "SASU · France",
-        entries: [
-          {
-            title: "Publisher",
-            body: "Code and Sorcery, SASU registered in France, publishes the apps listed above. Written inquiries and legal notices: [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
-          },
-        ],
-      },
     ];
 
 export const en = {

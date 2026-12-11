@@ -138,15 +138,6 @@ export function SplashPage({
           </div>
         </div>
       </div>
-
-      <div className="absolute inset-x-0 bottom-7 z-10 flex justify-center">
-        <p
-          className="px-6 text-center font-mono text-xs uppercase tracking-[0.14em] text-fg/45 sm:tracking-[0.22em]"
-          style={{ textShadow: "0 1px 16px hsl(var(--ink) / 0.85)" }}
-        >
-          {copy.rights}
-        </p>
-      </div>
     </div>
   );
 }
