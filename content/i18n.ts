@@ -90,6 +90,13 @@ export function pageMetadata({
   titleAbsolute?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${localizePath(path, locale)}`;
+  // Drawn at build time by app/og.png and app/fr/og.png — see lib/ogImage.
+  const image = {
+    url: `${SITE_URL}${localizePath("/og.png", locale)}`,
+    width: 1200,
+    height: 630,
+    alt: "Code and Sorcery",
+  };
   return {
     title: titleAbsolute ? { absolute: title } : title,
     description,
@@ -101,13 +108,13 @@ export function pageMetadata({
       siteName: "Code and Sorcery",
       locale: locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
-      images: [{ url: `${SITE_URL}/images/code-and-sorcery.png` }],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}/images/code-and-sorcery.png`],
+      images: [image],
     },
   };
 }
