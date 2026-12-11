@@ -37,7 +37,7 @@ export function LegalToc({
   return (
     <nav
       aria-label={title}
-      className="hidden lg:sticky lg:top-28 lg:flex lg:max-h-[calc(100dvh-9rem)] lg:flex-col lg:self-start"
+      className="hidden print:!hidden lg:sticky lg:top-28 lg:flex lg:max-h-[calc(100dvh-9rem)] lg:flex-col lg:self-start"
     >
       <h2 className="eyebrow mb-4 shrink-0">{title}</h2>
       <ol

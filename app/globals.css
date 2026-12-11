@@ -620,3 +620,62 @@ html[data-navigation="to-entrance"]::view-transition-new(root) {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Print — mostly for the legal documents, which readers save and file.
+   --------------------------------------------------------------------------- */
+
+@media print {
+  /* Paper is white whatever the reader browses in: the light theme's roles,
+     with the accents taken down to inks a printer holds. Matches every
+     theme selector above on specificity and comes later, so it wins. */
+  html[data-theme],
+  :root,
+  .theme-dark {
+    --ink: 0 0% 100%;
+    --ink-sunken: 0 0% 100%;
+    --ink-raised: 0 0% 100%;
+    --fg: 0 0% 8%;
+    --fg-dim: 0 0% 18%;
+    --fg-faint: 0 0% 32%;
+    --ember: 20 100% 35%;
+    --arcane: 20 100% 35%;
+    --interactive: 20 100% 35%;
+    --link-accent: 20 100% 32%;
+    --card-glow: 20 100% 35%;
+    --line: 0 0% 82%;
+    --line-strong: 0 0% 65%;
+    --veil: 0 0% 100% / 0;
+    --panel: 0 0% 96% / 1;
+    --panel-strong: 0 0% 94% / 1;
+    color-scheme: light;
+  }
+
+  /* Content below the fold is still waiting for a scroll that a printer
+     never makes — see Reveal.tsx. */
+  .reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .grain::after {
+    content: none;
+  }
+
+  /* On paper a link cannot be followed, so say where it goes. Mail links
+     already read as their address. */
+  .prose-arcane a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+
+  .prose-arcane h2 {
+    break-after: avoid;
+  }
+  .prose-arcane li,
+  .prose-arcane p {
+    orphans: 3;
+    widows: 3;
+  }
+}

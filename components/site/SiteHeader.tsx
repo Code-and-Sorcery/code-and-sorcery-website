@@ -52,7 +52,7 @@ export function SiteHeader({
        place while the page underneath fades and moves — see globals.css. */
     <header
       className={cn(
-        "site-header z-50 w-full transition-colors duration-500",
+        "site-header z-50 w-full transition-colors duration-500 print:hidden",
         floating
           ? "absolute inset-x-0 top-0 border-b border-transparent"
           : "sticky top-0 border-b border-line bg-ink/80 backdrop-blur-xl",

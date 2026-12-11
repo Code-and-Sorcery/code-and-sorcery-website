@@ -40,7 +40,7 @@ export function ReadingProgress() {
   return (
     <div
       aria-hidden="true"
-      className="fixed inset-x-0 top-0 z-[55] h-px bg-transparent"
+      className="fixed inset-x-0 top-0 z-[55] h-px bg-transparent print:hidden"
     >
       <div
         className="h-full origin-left bg-gradient-to-r from-ember to-arcane"

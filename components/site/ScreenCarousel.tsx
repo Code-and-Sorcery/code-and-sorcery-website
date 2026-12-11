@@ -186,7 +186,7 @@ export function ScreenCarousel({
           </li>
         ))}
       </ul>
-      <div className="flex justify-end gap-2">
+      <div className="flex justify-end gap-2 print:hidden">
         <button type="button" className={button} onClick={() => step(-1)} disabled={edges.start} aria-label={previous}>
           <ArrowLeftIcon className="h-4 w-4" />
         </button>

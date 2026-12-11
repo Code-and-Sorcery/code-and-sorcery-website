@@ -60,7 +60,7 @@ export function SiteFooter({
   ];
 
   return (
-    <footer className="relative mt-24 border-t border-line bg-ink-sunken/60">
+    <footer className="relative mt-24 border-t border-line bg-ink-sunken/60 print:hidden">
       <div className="container py-14">
         <div className="grid gap-12 md:grid-cols-[1.4fr_repeat(4,minmax(0,1fr))]">
           <div className="space-y-4">

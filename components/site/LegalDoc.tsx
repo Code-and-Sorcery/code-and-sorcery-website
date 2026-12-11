@@ -61,7 +61,9 @@ export function LegalDoc({
 
         <RuneDivider className="my-12" />
 
-        <div className="grid gap-12 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16">
+        {/* Block on paper: the contents column is not printed, and the grid
+            would otherwise seat the article in its narrow track. */}
+        <div className="grid gap-12 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16 print:block">
           <LegalToc sections={doc.sections} title={dict.common.onThisPage} />
 
           <article className="prose-arcane max-w-2xl space-y-12">

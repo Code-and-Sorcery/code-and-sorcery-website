@@ -7,7 +7,7 @@ export function ArcaneBackdrop() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-ink"
+      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-ink print:hidden"
     >
       {/* Grid, fading out at every viewport edge. Anchored from the centre rather than the
           default top-left corner, so the tiling is symmetric about the middle of
