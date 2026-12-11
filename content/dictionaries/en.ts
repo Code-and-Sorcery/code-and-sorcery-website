@@ -178,7 +178,7 @@ const primzTerms: LegalDocument = {
   eyebrow: "Primz",
   title: "Terms of Use",
   updated: "June 1, 2026",
-  lead: "The licence, the responsibilities, and the legal terms that come with using Primz.",
+  lead: "The license, the responsibilities, and the legal terms that come with using Primz.",
   sections: [
     {
       id: "acceptance",
@@ -784,7 +784,7 @@ const lanceTerms: LegalDocument = {
           p: "The subscription lends you every set on sale for as long as it is active. It is paid in advance, at the price shown when you subscribe, and **renews automatically** at the end of each period unless you cancel it beforehand from your Google Play or Apple account. The App links to the store page where you manage it.",
         },
         {
-          p: "Cancelling takes effect at the end of the period already paid for. When the subscription ends, the sets it lent are withdrawn; the sets you bought or unlocked with a voucher stay. Periods already paid for are refunded only where the store’s policy or the law provides for it. A price change is announced by the store, under its rules, before it applies to you.",
+          p: "Canceling takes effect at the end of the period already paid for. When the subscription ends, the sets it lent are withdrawn; the sets you bought or unlocked with a voucher stay. Periods already paid for are refunded only where the store’s policy or the law provides for it. A price change is announced by the store, under its rules, before it applies to you.",
         },
         {
           p: "Uninstalling the App does **not** cancel the subscription: cancel it from your store account.",
@@ -960,7 +960,7 @@ const legalIndexGroups: LegalIndexGroup[] = [
           },
           {
             title: "Terms of Use",
-            body: "Licence, responsibilities, liability and governing law.",
+            body: "License, responsibilities, liability and governing law.",
             path: "/primz/terms",
           },
         ],
@@ -989,11 +989,11 @@ const legalIndexGroups: LegalIndexGroup[] = [
         entries: [
           {
             title: "No separate policy",
-            body: "The extension runs entirely inside your editor, with no account, no telemetry and no network call. There is nothing for a privacy policy to describe, and no terms to accept beyond the licence.",
+            body: "The extension runs entirely inside your editor, with no account, no telemetry and no network call. There is nothing for a privacy policy to describe, and no terms to accept beyond the license.",
           },
           {
-            title: "MIT licence",
-            body: "The source is public and the licence text sits in the repository.",
+            title: "MIT license",
+            body: "The source is public and the license text sits in the repository.",
             href: "https://github.com/Code-and-Sorcery/vscode-env-checker/blob/main/LICENSE",
           },
         ],
@@ -1004,7 +1004,7 @@ const legalIndexGroups: LegalIndexGroup[] = [
         entries: [
           {
             title: "Publisher",
-            body: "Code and Sorcery, SASU registered in France, publishes the apps listed above. Written enquiries and legal notices: [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
+            body: "Code and Sorcery, SASU registered in France, publishes the apps listed above. Written inquiries and legal notices: [contact@codeandsorcery.fr](mailto:contact@codeandsorcery.fr).",
           },
         ],
       },
@@ -1033,7 +1033,7 @@ export const en = {
     readMore: "Read more",
     backHome: "Back to the entrance",
     backToApps: "Back to apps",
-    license: "Licence",
+    license: "License",
     status: "Status",
     platform: "Platform",
     stack: "Stack",
@@ -1094,7 +1094,7 @@ export const en = {
   },
 
   apps: {
-    eyebrow: "Catalogue",
+    eyebrow: "Catalog",
     title: "Apps from the anvil",
     lead: "Everything Code and Sorcery has published or is preparing to publish. Legal documents for each one live in the Legal section.",
     entries: {
@@ -1116,7 +1116,7 @@ export const en = {
     },
     forgeTitle: "Still on the anvil",
     forgeBody:
-      "Hammered on, not public yet. Each one moves up into the catalogue when it is ready, not before.",
+      "Hammered on, not public yet. Each one moves up into the catalog when it is ready, not before.",
   },
 
   envChecker: {
@@ -1303,7 +1303,7 @@ export const en = {
   legalIndex: {
     eyebrow: "Legal",
     title: "App documents",
-    lead: "Terms of use, privacy policies and licences for everything Code and Sorcery publishes.",
+    lead: "Terms of use, privacy policies and licenses for everything Code and Sorcery publishes.",
     groups: legalIndexGroups,
   },
 

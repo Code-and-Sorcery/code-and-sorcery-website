@@ -732,7 +732,7 @@ const lanceTerms: LegalDocument = {
       heading: "Ce qu’est Lancé",
       blocks: [
         {
-          p: "Lancé est un lanceur de dés en 3D pour les jeux de rôle et les jeux de société. Vous composez un lancer, jetez les dés d’une touche, d’un glissement ou d’une secousse, et gardez vos lancers favoris et un historique. Elle ne demande aucun compte et n’affiche aucune publicité.",
+          p: "Lancé est un lanceur de dés en 3D pour les jeux de rôle et les jeux de société. Vous composez un lancer, jetez les dés d’un toucher, d’un glissement ou d’une secousse, et gardez vos lancers favoris et un historique. Elle ne demande aucun compte et n’affiche aucune publicité.",
         },
         {
           p: "Lancé est faite pour jouer. Elle n’est pas conçue pour les jeux d’argent, les paris ou toute décision comportant un enjeu d’argent ou un autre enjeu réel, et ne doit pas y servir.",
@@ -744,7 +744,7 @@ const lanceTerms: LegalDocument = {
       heading: "Comment les résultats sont tirés",
       blocks: [
         {
-          p: "En **mode physique**, les dés roulent dans une simulation physique et la face du dessus donne le résultat. En **mode harmonisé**, les résultats sont tirés de sacs de valeurs qui les équilibrent sur une série de lancers : ils forment alors volontairement moins de séries, et ne sont plus indépendants d’un lancer à l’autre. Vous choisissez le mode dans l’Application.",
+          p: "En **mode Physique**, les dés roulent dans une simulation physique et la face du dessus donne le résultat. En **mode Harmonisé**, les résultats sont tirés de sacs de valeurs qui les équilibrent sur une série de lancers : ils forment alors volontairement moins de séries, et ne sont plus indépendants d’un lancer à l’autre. Vous choisissez le mode dans l’Application.",
         },
         {
           p: "Les dés et les plateaux, inclus ou achetés, changent l’apparence du jeu, **jamais les probabilités**. Ni nous ni les autres joueurs ne pouvons orienter un résultat.",
@@ -844,7 +844,7 @@ const lanceTerms: LegalDocument = {
       heading: "Votre partie sur votre appareil",
       blocks: [
         {
-          p: "Vos lancers, favoris, historique, réglages et les sacs du mode harmonisé restent sur votre appareil. Désinstaller l’Application ou effacer ses données les supprime définitivement, et nous ne pouvons pas les récupérer. Les achats et l’abonnement se restaurent depuis le store.",
+          p: "Vos lancers, favoris, historique, réglages et les sacs du mode Harmonisé restent sur votre appareil. Désinstaller l’Application ou effacer ses données les supprime définitivement, et nous ne pouvons pas les récupérer. Les achats et l’abonnement se restaurent depuis le store.",
         },
       ],
     },
